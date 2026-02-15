@@ -1,0 +1,129 @@
+{
+	"classes": [
+		{
+			"id": 0,
+			"name": "Commoner",
+			"description": "No specialized training. The baseline human experience.",
+			"favoredAttributes": ["ENDURANCE"],
+			"majorSkills": ["Cooking", "Reading"],
+			"minorSkills": ["Athletics", "Driving", "Gaming"],
+			"requiredSkills": {},
+			"perks": []
+		},
+		{
+			"id": 1,
+			"name": "Athlete",
+			"description": "Peak physical condition through disciplined training. Masters of the body.",
+			"favoredAttributes": ["STRENGTH", "ENDURANCE", "AGILITY"],
+			"majorSkills": ["Athletics", "Lifting", "Acrobatics"],
+			"minorSkills": ["Hand-to-hand", "Wrestling", "Meditation/prayer"],
+			"requiredSkills": {
+				"Athletics": 40.0,
+				"Lifting": 35.0
+			},
+			"perks": [
+				{
+					"id": 0,
+					"lvlToUnlock": 5,
+					"name": "Iron Body",
+					"description": "Increased damage resistance and faster recovery from physical exertion."
+				},
+				{
+					"id": 1,
+					"lvlToUnlock": 10,
+					"name": "Second Wind",
+					"description": "Stamina regeneration rate doubled during combat or intense activity."
+				},
+				{
+					"id": 2,
+					"lvlToUnlock": 15,
+					"name": "Unstoppable",
+					"description": "Movement speed cannot be reduced below 80% of base value."
+				}
+			]
+		},
+		{
+			"id": 2,
+			"name": "Scholar",
+			"description": "Master of knowledge and written word. Seeks understanding through study.",
+			"favoredAttributes": ["INTELLIGENCE", "WILLPOWER"],
+			"majorSkills": ["Reading", "Writing", "History", "Philosophy"],
+			"minorSkills": ["Mathematics", "Investigation", "Memory Palace"],
+			"requiredSkills": {
+				"Reading": 50.0,
+				"Writing": 30.0,
+				"History": 25.0
+			},
+			"perks": [
+				{
+					"id": 0,
+					"lvlToUnlock": 5,
+					"name": "Speed Reader",
+					"description": "Process written information 50% faster without loss of comprehension."
+				},
+				{
+					"id": 1,
+					"lvlToUnlock": 10,
+					"name": "Sage Mind",
+					"description": "Mana regeneration increased by 25%. Memory Palace skill gains doubled."
+				}
+			]
+		},
+		{
+			"id": 3,
+			"name": "Psychonaut",
+			"description": "Explorer of consciousness and altered states. Reality is negotiable.",
+			"favoredAttributes": ["WILLPOWER", "LUCK", "INTELLIGENCE"],
+			"majorSkills": ["Psychonautics", "Meditation/prayer", "Mysticism"],
+			"minorSkills": [
+				"Apophenia",
+				"Chronesthesia",
+				"Tulpamancy",
+				"Memory Palace"
+			],
+			"requiredSkills": {
+				"Psychonautics": 60.0,
+				"Meditation/prayer": 40.0
+			},
+			"perks": [
+				{
+					"id": 0,
+					"lvlToUnlock": 5,
+					"name": "Navigator",
+					"description": "Reduced decay rate for Psychonautics and Meditation skills."
+				},
+				{
+					"id": 1,
+					"lvlToUnlock": 10,
+					"name": "Reality Leak",
+					"description": "Synchronicity multiplier increased. Apophenia skill gains doubled."
+				},
+				{
+					"id": 2,
+					"lvlToUnlock": 20,
+					"name": "Windmill Sense",
+					"description": "Detect ontological anomalies. Chronesthesia XP gain increased by 50%."
+				}
+			]
+		},
+		{
+			"id": 4,
+			"name": "Buddha",
+			"description": "Stop, stop, do not talk. The ultimate truth is to not even think.",
+			"favoredAttributes": ["WILLPOWER", "INTELLIGENCE", "ENDURANCE", "LUCK"],
+			"majorSkills": ["Zen", "Meditation/prayer", "Philosophy"],
+			"minorSkills": ["Psychonautics", "Mysticism", "Apophenia"],
+			"requiredSkills": {
+				"Zen": 100.0
+			},
+			"perks": [
+				{
+					"id": 0,
+					"lvlToUnlock": 1,
+					"name": "Enlightenment",
+					"description": "Skill decay disabled for all mental/spiritual skills. Mana regeneration tripled."
+				}
+			]
+		}
+	]
+}
