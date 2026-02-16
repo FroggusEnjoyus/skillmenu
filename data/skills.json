@@ -14,32 +14,32 @@
 			"decayRate": 0.08,
 			"isCustom": false,
 			"inputType": "rep",
-			"xpPerUnit": 0.1,
+			"xpPerUnit": 1,
 			"unitName": "meters jogged, hiked, rowed",
 			"hasCustomTiers": true,
 			"tierDefs": [
 				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 5000,
+					"xpThreshold": 10000,
 					"exponent": 0.5,
 					"divisor": 5.7
 				},
 				{
 					"tier": "JOURNEYMAN",
-					"xpThreshold": 25000,
+					"xpThreshold": 50000,
 					"exponent": 0.4,
 					"divisor": 3.5
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 125000,
+					"xpThreshold": 400000,
 					"exponent": 0.3,
 					"divisor": 2.8
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 725000,
+					"xpThreshold": 1000000,
 					"exponent": 0.2,
 					"divisor": 2.2
 				}

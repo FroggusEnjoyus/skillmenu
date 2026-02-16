@@ -84,7 +84,7 @@ struct TierDef {
   float divisor;        // tuning knob per tier
 };
 
-static const std::array<TierDef, 5> tiers = {{
+static const std::array<TierDef, 5> globalTiers = {{
     //----------tier, xpThreshold, exponent, divisor
     {SkillTier::NOVICE, 0, 0.6f, 8.0f},
     {SkillTier::APPRENTICE, 5000, 0.5f, 5.7f},
@@ -212,6 +212,7 @@ XPInputType parseInputType(const std::string &name);
 std::string attrNameFromID(AttributeID id);
 std::string tierNameFromEnum(SkillTier tier);
 std::string inputTypeToString(XPInputType type);
+extern const TierDef &getTier(const Skill &skill);
 
 // external variables
 extern std::vector<PlayerClass> classRegistry;

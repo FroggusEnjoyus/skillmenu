@@ -1,5 +1,6 @@
 #include "House.h"
-#include <iostream>
+
+bool DEBUG_MODE = false;
 
 using json = nlohmann::json;
 

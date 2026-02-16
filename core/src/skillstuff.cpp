@@ -1,12 +1,12 @@
 #include "House.h"
 
 const TierDef &getTier(const Skill &skill) {
-  const auto &tierList = skill.hasCustomTiers ? skill.customTiers : tiers;
-  for (size_t i = tiers.size() - 1; i > 0; i--) {
-    if (skill.XP >= tiers[i].xpThreshold)
-      return tiers[i];
+  const auto &tierList = skill.hasCustomTiers ? skill.customTiers : globalTiers;
+  for (size_t i = tierList.size() - 1; i > 0; i--) {
+    if (skill.XP >= tierList[i].xpThreshold)
+      return tierList[i];
   }
-  return tiers[0];
+  return tierList[0];
 }
 
 SkillTier parseSkillTier(const std::string &name) {
@@ -55,6 +55,14 @@ void CharSheet::applyDecay(std::chrono::system_clock::time_point now) {
     const auto &tier = getTier(skill);
 
     float avgXPPerDay = static_cast<float>(skill.XP) / totalDays;
+    if (DEBUG_MODE)
+      std::cout << "avgXPPerDay = " << avgXPPerDay
+                << "; \n decayMultiplier = " << skill.decayMultiplier
+                << "; \n decayRate = " << skill.decayRate
+                << ";\n TOTAL DECAY = "
+                << std::pow(avgXPPerDay, tier.exponent) / tier.divisor *
+                       (skill.decayMultiplier)
+                << "; \n";
     skill.currentLvl -= std::pow(avgXPPerDay, tier.exponent) / tier.divisor *
                         (skill.decayMultiplier);
   }
@@ -63,9 +71,11 @@ void CharSheet::applyDecay(std::chrono::system_clock::time_point now) {
 
 void CharSheet::updateTier(SkillID id) {
   Skill &skill = skills[id];
-  for (size_t i = tiers.size() - 1; i > 0; i--) {
-    if (skill.XP >= tiers[i].xpThreshold) {
-      skill.tier = tiers[i].tier;
+  const auto &tierList = skill.hasCustomTiers ? skill.customTiers : globalTiers;
+
+  for (size_t i = tierList.size() - 1; i > 0; i--) {
+    if (skill.XP >= tierList[i].xpThreshold) {
+      skill.tier = tierList[i].tier;
       return;
     }
   }
@@ -80,6 +90,8 @@ void CharSheet::addXP(SkillID id, uint32_t xp) {
   uint32_t startXP = skill.XP;
   skill.XP += xp;
   uint32_t endXP = skill.XP;
+
+  const auto &tiers = skill.hasCustomTiers ? skill.customTiers : globalTiers;
 
   const auto &tier = getTier(skill);
   float multiplier = skill.isMajor ? 1.3f : 1.0f;
