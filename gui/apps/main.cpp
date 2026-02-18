@@ -28,8 +28,7 @@ int main(int argc, char *argv[]) {
 
     BeginFrame(gui);
 
-    // Your UI rendering
-    RenderCharSheet(sheet);
+    RenderCharSheet(sheet, gui);
 
     EndFrame(gui);
   }

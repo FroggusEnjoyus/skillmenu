@@ -9,7 +9,7 @@ AttributeID parseAttrName(const std::string &name) {
       {"AGILITY", AttributeID::AGILITY},
       {"SPEED", AttributeID::SPEED},
       {"ENDURANCE", AttributeID::ENDURANCE},
-      {"CHARISMA", AttributeID::CHARISMA},
+      {"PERSONALITY", AttributeID::PERSONALITY},
       {"LUCK", AttributeID::LUCK}};
   auto it = lookup.find(name);
   return (it != lookup.end()) ? it->second : AttributeID::STRENGTH;
@@ -29,8 +29,8 @@ std::string attrNameFromID(AttributeID id) {
     return "SPEED";
   case AttributeID::ENDURANCE:
     return "ENDURANCE";
-  case AttributeID::CHARISMA:
-    return "CHARISMA";
+  case AttributeID::PERSONALITY:
+    return "PERSONALITY";
   case AttributeID::LUCK:
     return "LUCK";
   default:
@@ -185,9 +185,9 @@ Attribute Endurance{
         },
 };
 
-Attribute Charisma{
-    .ID = AttributeID::CHARISMA,
-    .name = "Charisma",
+Attribute Personality{
+    .ID = AttributeID::PERSONALITY,
+    .name = "Personality",
     .description =
         "Social magnetism, persuasive ability, force of personality. "
         "Determines effectiveness in social interactions, leadership "
@@ -214,5 +214,5 @@ Attribute Luck{
 };
 
 const Attribute *attributeDefinitions[8] = {
-    &Strength, &Intelligence, &Willpower, &Agility,
-    &Speed,    &Endurance,    &Charisma,  &Luck};
+    &Strength, &Intelligence, &Willpower,   &Agility,
+    &Speed,    &Endurance,    &Personality, &Luck};

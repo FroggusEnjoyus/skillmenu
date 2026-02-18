@@ -4,6 +4,7 @@
 #include <chrono>
 #include <cmath>
 #include <cstdint>
+#include <cstdio>
 #include <fstream>
 #include <iostream>
 #include <nlohmann/json.hpp>
@@ -23,7 +24,7 @@ enum class AttributeID : uint8_t {
   AGILITY,
   SPEED,
   ENDURANCE,
-  CHARISMA,
+  PERSONALITY,
   LUCK,
   COUNT
 };

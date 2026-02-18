@@ -86,41 +86,41 @@ void CharSheet::addXP(SkillID id, uint32_t xp) {
   // Add xp to a specified Skill and recalculate skill level based on added XP,
   // the previous skill decay, and the overall skill lvl and tier
   Skill &skill = skills[id];
-
-  uint32_t startXP = skill.XP;
-  skill.XP += xp;
-  uint32_t endXP = skill.XP;
-
   const auto &tiers = skill.hasCustomTiers ? skill.customTiers : globalTiers;
-
-  const auto &tier = getTier(skill);
+  // const auto &tier = getTier(skill);
   float multiplier = skill.isMajor ? 1.3f : 1.0f;
 
+  float oldLevel = skill.currentLvl;
+
+  // Add xp
+  // uint32_t startXP = skill.XP;
+  skill.XP += xp * (multiplier + skill.decayMultiplier);
+  // uint32_t endXP = skill.XP;
   // Level accumulation varies across 5 tiers:
   // novice, apprentice, journeyman, expert, master
 
+  // Recalculate level from scratch from overall xp
+  skill.currentLvl = 0.0f;
+  uint32_t xpInTier;
+  uint32_t tierStart;
+  uint32_t tierEnd;
+
   for (size_t i = 0; i < tiers.size(); i++) {
     // walking through tiers
-    uint32_t tierStart = tiers[i].xpThreshold;
-    uint32_t tierEnd =
-        (i + 1 < tiers.size()) ? tiers[i + 1].xpThreshold : UINT32_MAX;
+    tierStart = tiers[i].xpThreshold;
+    tierEnd = (i + 1 < tiers.size()) ? tiers[i + 1].xpThreshold : UINT32_MAX;
 
-    if (startXP >= tierEnd)
-      continue;
-
-    if (endXP <= tierStart)
+    if (skill.XP <= tierStart)
       break;
 
-    // Clamp to the slice of XP that falls in this tier
-    uint32_t sliceStart = std::max(startXP, tierStart);
-    uint32_t sliceEnd = std::min(endXP, tierEnd);
-    uint32_t sliceXP = sliceEnd - sliceStart;
+    xpInTier = std::min(skill.XP, tierEnd) - tierStart;
 
-    skill.currentLvl += std::pow(sliceXP, tiers[i].exponent) /
-                        tiers[i].divisor * (multiplier + skill.decayMultiplier);
+    skill.currentLvl +=
+        std::pow(xpInTier, tiers[i].exponent) / tiers[i].divisor;
   }
+
   skill.decayMultiplier *= 0.7f;
-  if (skill.decayMultiplier < 0.01f)
+  if (skill.decayMultiplier < 0.001f)
     skill.decayMultiplier = 0.0f;
 
   skill.lastActivity = std::chrono::system_clock::now();

@@ -1,11 +1,91 @@
+#include "House.h"
 #include "Painting.h"
 #include "imgui.h"
-#include <algorithm>
-#include <iostream>
+
+void RenderTabBar(GUIContext &ctx, CharSheet &sheet) {
+  ImGui::Separator();
+
+  const char *tabNames[] = {"Gen", "Attr", "Skill", "Class", "Stat"};
+  float buttonWidth = 75.0f;
+  float spacing = ImGui::GetStyle().ItemSpacing.x;
+  float totalWidth = (buttonWidth * 5) + (spacing * 4);
+
+  float windowWidth = ImGui::GetContentRegionAvail().x;
+  float offsetX = (windowWidth - totalWidth) * 0.5f;
+
+  if (offsetX > 0) {
+    ImGui::SetCursorPosX(ImGui::GetCursorPosX() + offsetX);
+  }
+
+  for (int i = 0; i < 5; i++) {
+    if (i > 0)
+      ImGui::SameLine();
+    bool selected = (ctx.state.currentTab == static_cast<MenuTab>(i));
+
+    if (selected) {
+      ImGui::PushStyleColor(ImGuiCol_Button, ImVec4(0.75f, 0.70f, 0.58f, 1.0f));
+    }
+
+    if (ImGui::Button(tabNames[i], ImVec2(buttonWidth, 75))) {
+      ctx.state.currentTab = static_cast<MenuTab>(i);
+    };
+
+    if (selected) {
+      ImGui::PopStyleColor();
+    }
+  }
+  ImGui::Separator();
+}
+
+void RenderGeneralPage(CharSheet &sheet) {
+  ImGui::BeginChild("General", ImVec2(0, 0), true);
+
+  ImGui::BeginTable("GeneralLayout", 2, ImGuiTableFlags_BordersInnerV);
+  ImGui::TableSetupColumn("Left", ImGuiTableColumnFlags_WidthFixed, 320.0f);
+  ImGui::TableSetupColumn("Right", ImGuiTableColumnFlags_WidthStretch);
+
+  ImGui::TableNextRow();
+
+  ImGui::TableNextColumn();
+  RenderAttributePanel(sheet);
+
+  ImGui::TableNextColumn();
+
+  if (sheet.activeClass) {
+    ImGui::Text("Active Class: %s", sheet.activeClass->name.c_str());
+    ImGui::Text("Level: %d", sheet.getCurrentClassLevel());
+    ImGui::Separator();
+
+    // Major skills
+    if (!sheet.activeClass->majorSkills.empty()) {
+      ImGui::Text("Major skills:");
+      for (SkillID id : sheet.activeClass->majorSkills) {
+        const auto &skill = sheet.skills[id];
+        ImGui::Text(" %s: %.1f", skill.name.c_str(), skill.currentLvl);
+      }
+    }
+    ImGui::Separator();
+
+    // Minor skills
+    if (!sheet.activeClass->minorSkills.empty()) {
+      ImGui::Text("Minor skills: ");
+      for (SkillID id : sheet.activeClass->minorSkills) {
+        const auto &skill = sheet.skills[id];
+        ImGui::Text(" %s: %.1f", skill.name.c_str(), skill.currentLvl);
+      }
+    }
+  } else {
+    ImGui::Text("No class assigned");
+  }
+
+  ImGui::EndTable();
+
+  ImGui::EndChild();
+}
 
 void RenderAttributePanel(CharSheet &sheet) {
   ImGui::BeginChild("Attributes", ImVec2(300, 0), true);
-  ImGui::Text("Attributes");
+  ImGui::Text("Attributes:");
   ImGui::Separator();
 
   for (const auto &attr : sheet.attributes) {
@@ -17,7 +97,7 @@ void RenderAttributePanel(CharSheet &sheet) {
     ImGui::Text("%d", attr.calculatedValue);
 
     float progress = attr.calculatedValue / 100.0f;
-    ImGui::ProgressBar(progress, ImVec2(-1, 0), "");
+    ImGui::ProgressBar(progress, ImVec2(-1, 12.0f), "");
   }
   ImGui::EndChild();
 };
@@ -35,7 +115,7 @@ void RenderSkillList(CharSheet &sheet) {
   ImGui::Separator();
 
   static int n_units = 5;
-  static int selectedSkillID = -1;
+  static uint16_t selectedSkillID = -1;
 
   // Sorting skills
 
@@ -49,20 +129,45 @@ void RenderSkillList(CharSheet &sheet) {
     return a->currentLvl > b->currentLvl;
   });
 
+  float textHeight;
+  float barHeight;
+  float yOffset;
+  float tierProgress;
   // Skill rows
   for (auto *skill : skills) {
     ImGui::PushID(skill->ID);
 
     if (skill->isMajor) {
-      ImGui::TextColored(ImVec4(1.0f, 0.8f, 0.4f, 1.0f), "%s",
+      ImGui::TextColored(ImVec4(1.0f, 0.2f, 0.2f, 1.0f), "%s",
                          skill->name.c_str());
     } else {
       ImGui::Text("%s", skill->name.c_str());
     }
 
     // Skill level and progress bar
-    ImGui::SameLine(250);
+    ImGui::SameLine();
     ImGui::Text("%.1f", skill->currentLvl);
+
+    // Tier progress percentage
+    const auto &tier = getTier(*skill);
+    tierProgress = 0.0f;
+    std::string currentTierName = tierNameFromEnum(tier.tier).c_str();
+
+    // Skill level progress bar
+
+    float lvlProgress = skill->currentLvl - std::floor(skill->currentLvl);
+
+    char lvlLabel[32];
+    int currentLvl = static_cast<int>(std::floor(skill->currentLvl));
+    sprintf(lvlLabel, "%d", currentLvl);
+
+    textHeight = ImGui::GetTextLineHeight();
+    barHeight = 10.0f;
+    yOffset = (textHeight - barHeight) * 0.5f;
+
+    ImGui::SameLine();
+    ImGui::SetCursorPosY(ImGui::GetCursorPosY() + yOffset);
+    ImGui::ProgressBar(lvlProgress, ImVec2(150, 10), "");
 
     // Add XP button
     ImGui::SameLine();
@@ -86,29 +191,14 @@ void RenderSkillList(CharSheet &sheet) {
       }
     }
 
-    // Progress bar to next tier
-    const auto &tier = getTier(*skill);
-    float tierProgress = 0.0f;
+    ImGui::SameLine();
+    ImGui::Text("[%s]", currentTierName.c_str());
+    ImGui::SameLine();
+    ImGui::Text("XP: [%d]", skill->XP);
+    // ImGui::ProgressBar(tierProgress, ImVec2(400, 12), "");
 
-    if (tier.tier < SkillTier::MASTER) {
-      // find when next tier begins
-      uint32_t nextThreshold = 0;
-      for (const auto &t :
-           (skill->hasCustomTiers ? skill->customTiers : globalTiers)) {
-        if (static_cast<int>(t.tier) > static_cast<int>(tier.tier)) {
-          nextThreshold = t.xpThreshold;
-          break;
-        }
-      }
-      if (nextThreshold > tier.xpThreshold) {
-        tierProgress = float(skill->XP - tier.xpThreshold) /
-                       float(nextThreshold - tier.xpThreshold);
-        tierProgress = std::clamp(tierProgress, 0.0f, 1.0f);
-      }
-    }
-
-    ImGui::ProgressBar(tierProgress, ImVec2(-1, 0), "");
     ImGui::PopID();
+
     if (openPopup) {
       ImGui::OpenPopup("AddUnitsPopup");
       openPopup = false;
@@ -143,30 +233,49 @@ void RenderSkillList(CharSheet &sheet) {
   ImGui::EndChild();
 }
 
-void RenderCharSheet(CharSheet &sheet) {
+void RenderCharSheet(CharSheet &sheet, GUIContext &ctx) {
   ImGui::SetNextWindowPos(ImVec2(0, 0));
   ImGui::SetNextWindowSize(ImGui::GetIO().DisplaySize);
 
-  ImGui::Begin("Character Sheet", nullptr,
+  ImGui::Begin("Skillmenu", nullptr,
                ImGuiWindowFlags_NoTitleBar | ImGuiWindowFlags_NoResize |
                    ImGuiWindowFlags_NoMove | ImGuiWindowFlags_NoCollapse);
   // header
-  ImGui::Text("Name: %s", sheet.playerName.c_str());
+  ImGui::Text("%s", sheet.playerName.c_str());
   if (sheet.activeClass) {
     ImGui::SameLine();
     ImGui::Text(" | Class: %s | Level: %d", sheet.activeClass->name.c_str(),
                 sheet.getCurrentClassLevel());
   }
+
+  // Main content area (leave space for tab bar at bottom)
+  float tabBarHeight = 80.0f;
+  ImGui::BeginChild("Content", ImVec2(0, -tabBarHeight), false);
+
+  // Render current page
+  switch (ctx.state.currentTab) {
+  case MenuTab::GENERAL:
+    RenderGeneralPage(sheet);
+    break;
+  case MenuTab::ATTRIBUTES:
+    // RenderAttributesPage(sheet, ctx.state);
+    break;
+  case MenuTab::SKILLS:
+    // RenderSkillsPage(sheet, ctx.state);
+    break;
+  case MenuTab::CLASS:
+    // RenderClassPage(sheet);
+    break;
+  case MenuTab::STATS:
+    // RenderStatsPage(sheet);
+    break;
+  }
+
+  ImGui::EndChild();
+  // Tab navigation
+  RenderTabBar(ctx, sheet);
+
   ImGui::Separator();
-
-  ImGui::Columns(2, "main", true);
-  ImGui::SetColumnWidth(0, 320);
-
-  RenderAttributePanel(sheet);
-
-  ImGui::NextColumn();
-
-  RenderSkillList(sheet);
 
   ImGui::Columns(1);
   ImGui::End();

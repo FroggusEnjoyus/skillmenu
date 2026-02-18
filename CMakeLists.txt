@@ -36,6 +36,7 @@ add_executable(skillmenu-gui
   gui/apps/main.cpp
   gui/src/brush.cpp
   gui/src/doodles.cpp
+  gui/src/theme.cpp
   ${IMGUI_SOURCES}
 )
 
@@ -58,5 +59,8 @@ target_link_libraries(skillmenu-gui PRIVATE
 # Copy data files to binary directory
 configure_file(${CMAKE_SOURCE_DIR}/data/skills.json ${CMAKE_RUNTIME_OUTPUT_DIRECTORY}/skills.json COPYONLY)
 configure_file(${CMAKE_SOURCE_DIR}/data/classes.json ${CMAKE_RUNTIME_OUTPUT_DIRECTORY}/classes.json COPYONLY)
-
+configure_file(${CMAKE_SOURCE_DIR}/gui/assets/Kingthings\ Petrock.ttf 
+               ${CMAKE_RUNTIME_OUTPUT_DIRECTORY}/assets/Kingthings\ Petrock.ttf COPYONLY)
+configure_file(${CMAKE_SOURCE_DIR}/gui/assets/Kingthings\ Petrock\ light.ttf 
+               ${CMAKE_RUNTIME_OUTPUT_DIRECTORY}/assets/Kingthings\ Petrock\ light.ttf COPYONLY)
 

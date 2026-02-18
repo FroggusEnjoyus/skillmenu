@@ -25,7 +25,12 @@ bool SetupGUI(GUIContext &ctx) {
   ImGui::CreateContext();
   ImGuiIO &io = ImGui::GetIO();
 
-  ImGui::StyleColorsDark();
+  // ImGui::StyleColorsDark();
+  io.Fonts->AddFontFromFileTTF("gui/assets/Kingthings Petrock.ttf", 32.0f);
+  io.Fonts->AddFontFromFileTTF("gui/assets/Kingthings Petrock light.ttf",
+                               32.0f);
+
+  ApplyOblivionTheme();
 
   ImGui_ImplSDL2_InitForOpenGL(ctx.window, ctx.gl_context);
   ImGui_ImplOpenGL3_Init(ctx.glsl_version);

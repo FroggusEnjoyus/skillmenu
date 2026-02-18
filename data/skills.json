@@ -18,30 +18,35 @@
 			"unitName": "meters jogged, hiked, rowed",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
 					"xpThreshold": 10000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
 					"xpThreshold": 50000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 400000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 1000000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
@@ -59,34 +64,39 @@
 			"decayRate": 0.08,
 			"isCustom": false,
 			"inputType": "rep",
-			"xpPerUnit": 5,
+			"xpPerUnit": 50,
 			"unitName": "excercise",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
 					"xpThreshold": 10000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
-					"xpThreshold": 25000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"xpThreshold": 50000,
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 75000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 250000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
@@ -103,34 +113,39 @@
 			"decayRate": 0.05,
 			"isCustom": false,
 			"inputType": "rep",
-			"xpPerUnit": 5,
-			"unitName": "exercise",
+			"xpPerUnit": 50,
+			"unitName": "rep of weight",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
 					"xpThreshold": 10000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
-					"xpThreshold": 30000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"xpThreshold": 50000,
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 90000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 150000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
@@ -149,34 +164,39 @@
 			"decayRate": 0.08,
 			"isCustom": false,
 			"inputType": "hourly",
-			"xpPerUnit": 100,
+			"xpPerUnit": 500,
 			"unitName": "hour",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 3000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
 					"xpThreshold": 50000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
 					"xpThreshold": 250000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 800000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
@@ -195,46 +215,51 @@
 			"decayRate": 0.08,
 			"isCustom": false,
 			"inputType": "hourly",
-			"xpPerUnit": 100,
+			"xpPerUnit": 500,
 			"unitName": "hour",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 3000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
 					"xpThreshold": 50000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
 					"xpThreshold": 250000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 800000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
 		{
 			"id": 5,
 			"name": "Bardcraft",
-			"description": "Playing a musical instrument. Affects your mana pool and your ability to play music and memorize melodies and instruments. Governs Intelligence, Willpower, Agility (finger dexterity), Charisma and Luck.",
+			"description": "Playing a musical instrument. Affects your mana pool and your ability to play music and memorize melodies and instruments. Governs Intelligence, Willpower, Agility (finger dexterity), Personality and Luck.",
 			"weights": {
 				"INTELLIGENCE": 0.5,
 				"WILLPOWER": 0.3,
 				"AGILITY": 0.35,
-				"CHARISMA": 0.4,
+				"PERSONALITY": 0.4,
 				"LUCK": 0.1
 			},
 			"daysUntilDecay": 5,
@@ -245,41 +270,46 @@
 			"unitName": "hour",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 5000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
 					"xpThreshold": 50000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 300000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 700000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
 		{
 			"id": 6,
 			"name": "Song",
-			"description": "Ability to sing. Affects your mana pool and your ability to sing songs and memorize lyrics and melodies. Governs Intelligence, Willpower, Charisma and Luck. Boosts endurance and stamina pool a bit.",
+			"description": "Ability to sing. Affects your mana pool and your ability to sing songs and memorize lyrics and melodies. Governs Intelligence, Willpower, Personality and Luck. Boosts endurance and stamina pool a bit.",
 			"weights": {
 				"INTELLIGENCE": 0.5,
 				"WILLPOWER": 0.3,
-				"CHARISMA": 0.7,
+				"PERSONALITY": 0.7,
 				"ENDURANCE": 0.1,
 				"LUCK": 0.1
 			},
@@ -291,42 +321,47 @@
 			"unitName": "hour",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 5000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
 					"xpThreshold": 50000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 300000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 700000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
 		{
 			"id": 7,
 			"name": "Dance",
-			"description": "Ability to dance. Affects your stamina and mana pools and your ability to dance and memorize movements. Governs Willpower, Agility, Intelligence, Charisma and Luck. Boosts endurance and stamina pool.",
+			"description": "Ability to dance. Affects your stamina and mana pools and your ability to dance and memorize movements. Governs Willpower, Agility, Intelligence, Personality and Luck. Boosts endurance and stamina pool.",
 			"weights": {
 				"INTELLIGENCE": 0.3,
 				"WILLPOWER": 0.3,
 				"AGILITY": 0.5,
-				"CHARISMA": 0.6,
+				"PERSONALITY": 0.6,
 				"ENDURANCE": 0.3,
 				"LUCK": 0.1
 			},
@@ -334,34 +369,39 @@
 			"decayRate": 0.02,
 			"isCustom": false,
 			"inputType": "hourly",
-			"xpPerUnit": 100,
+			"xpPerUnit": 500,
 			"unitName": "hour",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 5000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
 					"xpThreshold": 50000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 300000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 700000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
@@ -378,41 +418,46 @@
 			"decayRate": 0.02,
 			"isCustom": false,
 			"inputType": "rep",
-			"xpPerUnit": 100,
-			"unitName": "math problems solved OR hours studied",
+			"xpPerUnit": 500,
+			"unitName": "average difficulty math problems solved OR hours studied",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 5000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
 					"xpThreshold": 50000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 300000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 700000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
 		{
 			"id": 9,
 			"name": "Applied sciences (Physics, Chemistry, Biology, etc)",
-			"description": "Applied sciences. Affects your mana pool. Ability to apply mathematical models onlo real-world phenomena, conduct research and experiment. Governs Intelligence, Willpower, Endurance and Luck. Working with computer hardware and electronics goes into this skill.",
+			"description": "Applied sciences. Affects your mana pool. Ability to apply mathematical models onlo real-world phenomena, conduct research and experiment. Governs Intelligence, Willpower, Endurance and Luck.",
 			"weights": {
 				"INTELLIGENCE": 0.9,
 				"WILLPOWER": 0.9,
@@ -427,30 +472,35 @@
 			"unitName": "problems solved OR hours studied",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 5000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
 					"xpThreshold": 50000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 300000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 700000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
@@ -472,41 +522,46 @@
 			"unitName": "hours spent programming and scripting",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 5000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
-					"xpThreshold": 30000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"xpThreshold": 50000,
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 300000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 1000000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
 		{
 			"id": 11,
 			"name": "Polyglotism",
-			"description": "Ability to speak and understand multiple languages. Affects your mana pool. Governs Intelligence, Willpower, Charisma and Luck.",
+			"description": "Ability to speak and understand multiple languages. Affects your mana pool. Governs Intelligence, Willpower, Personality and Luck.",
 			"weights": {
 				"INTELLIGENCE": 0.7,
 				"WILLPOWER": 0.9,
-				"CHARISMA": 0.7,
+				"PERSONALITY": 0.7,
 				"LUCK": 0.7
 			},
 			"daysUntilDecay": 0,
@@ -519,45 +574,45 @@
 			"tierDefs": [
 				{
 					"tier": "NOVICE",
-					"xpThreshold": 10000,
-					"exponent": 0.6,
-					"divisor": 8.0
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
 				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 20000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
-					"xpThreshold": 40000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"xpThreshold": 50000,
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 80000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 100000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
 		{
 			"id": 12,
 			"name": "Visual Arts",
-			"description": "Painting, drawing, 3D modeling, animation, digital art. Affects your mana pool and ability to create visual representations. Governs Intelligence, Agility, Charisma and Willpower.",
+			"description": "Painting, drawing, 3D modeling, animation, digital art. Affects your mana pool and ability to create visual representations. Governs Intelligence, Agility, Personality and Willpower.",
 			"weights": {
 				"INTELLIGENCE": 0.7,
 				"WILLPOWER": 0.6,
 				"AGILITY": 0.2,
-				"CHARISMA": 0.3
+				"PERSONALITY": 0.3
 			},
 			"daysUntilDecay": 7,
 			"decayRate": 0.015,
@@ -567,39 +622,44 @@
 			"unitName": "hours creating art",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 5000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
 					"xpThreshold": 50000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 300000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 1000000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
 		{
 			"id": 13,
 			"name": "Trickery",
-			"description": "Acting, lying, deception, disguise, forgery. Affects your ability to deceive and perform. Governs Charisma, Intelligence, Agility and Luck.",
+			"description": "Acting, lying, deception, disguise, forgery. Affects your ability to deceive and perform. Governs Personality, Intelligence, Agility and Luck.",
 			"weights": {
-				"CHARISMA": 0.8,
+				"PERSONALITY": 0.8,
 				"INTELLIGENCE": 0.7,
 				"AGILITY": 0.3,
 				"LUCK": 0.5
@@ -612,39 +672,44 @@
 			"unitName": "successful deceptions or performances",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 3000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
-					"xpThreshold": 20000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"xpThreshold": 50000,
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 100000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 400000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
 		{
 			"id": 14,
 			"name": "Humor",
-			"description": "Comedy, wit, timing, making people laugh. Affects your mana pool and social influence. Governs Charisma, Intelligence and Luck.",
+			"description": "Comedy, wit, timing, making people laugh. Affects your mana pool and social influence. Governs Personality, Intelligence and Luck.",
 			"weights": {
-				"CHARISMA": 0.9,
+				"PERSONALITY": 0.9,
 				"INTELLIGENCE": 0.6,
 				"LUCK": 0.4
 			},
@@ -656,40 +721,45 @@
 			"unitName": "successful jokes or comedic performances",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 2000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
-					"xpThreshold": 15000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"xpThreshold": 50000,
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 80000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 300000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
 		{
 			"id": 15,
 			"name": "Mercantilism",
-			"description": "Money-making through any means - investing, business, trading, entrepreneurship. Affects your influence and resources. Governs Intelligence, Charisma, Willpower and Luck.",
+			"description": "Money-making through any means - investing, business, trading, entrepreneurship. Affects your influence and resources. Governs Intelligence, Personality, Willpower and Luck.",
 			"weights": {
 				"INTELLIGENCE": 0.8,
-				"CHARISMA": 0.7,
+				"PERSONALITY": 0.7,
 				"WILLPOWER": 0.6,
 				"LUCK": 0.9
 			},
@@ -701,42 +771,47 @@
 			"unitName": "currency earned (1 XP per USD)",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 5000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
 					"xpThreshold": 50000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 500000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 1000000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
 		{
 			"id": 16,
 			"name": "Mysticism",
-			"description": "Occult practices, rituals, spiritual exploration, esoteric knowledge and spiritual awareness. Affects your mana pool. Governs Willpower, Intelligence, Luck and Charisma.",
+			"description": "Occult practices, rituals, spiritual exploration, esoteric knowledge and spiritual awareness. Affects your mana pool. Governs Willpower, Intelligence, Luck and Personality.",
 			"weights": {
 				"WILLPOWER": 0.9,
 				"INTELLIGENCE": 0.7,
 				"LUCK": 0.6,
-				"CHARISMA": 0.3
+				"PERSONALITY": 0.3
 			},
 			"daysUntilDecay": 7,
 			"decayRate": 0.015,
@@ -746,30 +821,35 @@
 			"unitName": "rituals or deep mystical practices conducted",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 5000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
-					"xpThreshold": 30000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"xpThreshold": 50000,
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 150000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
 					"xpThreshold": 500000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
@@ -790,39 +870,44 @@
 			"unitName": "hours in meditation or deep prayer",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 3000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
-					"xpThreshold": 20000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"xpThreshold": 50000,
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 100000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 400000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
 		{
 			"id": 18,
 			"name": "Leadership",
-			"description": "Managing people, delegating, inspiring teams, organizational command. Affects your influence and social reach. Governs Charisma, Intelligence, Willpower.",
+			"description": "Managing people, delegating, inspiring teams, organizational command. Affects your influence and social reach. Governs Personality, Intelligence, Willpower.",
 			"weights": {
-				"CHARISMA": 0.9,
+				"PERSONALITY": 0.9,
 				"INTELLIGENCE": 0.7,
 				"WILLPOWER": 0.8
 			},
@@ -834,30 +919,35 @@
 			"unitName": "hours spent in leadership roles",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 5000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
-					"xpThreshold": 40000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"xpThreshold": 50000,
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 200000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 800000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
@@ -879,30 +969,35 @@
 			"unitName": "km driven",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 500,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
-					"xpThreshold": 5000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"xpThreshold": 50000,
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 80000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 300000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
@@ -924,30 +1019,35 @@
 			"unitName": "hours gaming",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 3000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
-					"xpThreshold": 25000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"xpThreshold": 50000,
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 150000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 600000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
@@ -967,30 +1067,35 @@
 			"unitName": "books completed",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 5000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
 					"xpThreshold": 50000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
 					"xpThreshold": 250000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 1000000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
@@ -998,9 +1103,9 @@
 		{
 			"id": 22,
 			"name": "Rhetoric",
-			"description": "Persuasion, debate, argumentation, seduction, and social manipulation. Affects your ability to convince, seduce, and win arguments. Governs Charisma, Intelligence and Willpower.",
+			"description": "Persuasion, debate, argumentation, seduction, and social manipulation. Affects your ability to convince, seduce, and win arguments. Governs Personality, Intelligence and Willpower.",
 			"weights": {
-				"CHARISMA": 0.9,
+				"PERSONALITY": 0.9,
 				"INTELLIGENCE": 0.7,
 				"WILLPOWER": 0.5
 			},
@@ -1012,40 +1117,45 @@
 			"unitName": "successful persuasions or debates",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 5000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
-					"xpThreshold": 30000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"xpThreshold": 50000,
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 150000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
 					"xpThreshold": 500000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
 		{
 			"id": 23,
 			"name": "Intimidation",
-			"description": "Threatening presence, asserting dominance, instilling fear. Affects your ability to control through force of will. Governs Strength, Charisma and Willpower.",
+			"description": "Threatening presence, asserting dominance, instilling fear. Affects your ability to control through force of will. Governs Strength, Personality and Willpower.",
 			"weights": {
 				"STRENGTH": 0.6,
-				"CHARISMA": 0.7,
+				"PERSONALITY": 0.7,
 				"WILLPOWER": 0.8
 			},
 			"daysUntilDecay": 7,
@@ -1056,30 +1166,35 @@
 			"unitName": "successful intimidations",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 3000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
-					"xpThreshold": 20000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"xpThreshold": 50000,
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 100000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 400000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
@@ -1100,30 +1215,35 @@
 			"unitName": "meals prepared",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 5000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
-					"xpThreshold": 30000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"xpThreshold": 50000,
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 150000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
 					"xpThreshold": 500000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
@@ -1144,41 +1264,46 @@
 			"unitName": "hours crafting",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 5000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
-					"xpThreshold": 40000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"xpThreshold": 50000,
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 200000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 800000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
 		{
 			"id": 26,
 			"name": "Tailoring",
-			"description": "Sewing, fashion design, garment creation and repair. Governs Agility, Intelligence and Charisma.",
+			"description": "Sewing, fashion design, garment creation and repair. Governs Agility, Intelligence and Personality.",
 			"weights": {
 				"AGILITY": 0.8,
 				"INTELLIGENCE": 0.5,
-				"CHARISMA": 0.4
+				"PERSONALITY": 0.4
 			},
 			"daysUntilDecay": 10,
 			"decayRate": 0.015,
@@ -1188,30 +1313,35 @@
 			"unitName": "hours sewing/designing",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 5000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
-					"xpThreshold": 40000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"xpThreshold": 50000,
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 200000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 700000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
@@ -1232,30 +1362,35 @@
 			"unitName": "hours gardening",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 5000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
-					"xpThreshold": 40000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"xpThreshold": 50000,
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 200000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 700000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
@@ -1275,30 +1410,35 @@
 			"unitName": "hours studying history",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 5000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
 					"xpThreshold": 50000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 300000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 1000000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
@@ -1319,41 +1459,46 @@
 			"unitName": "hours studying philosophy",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 5000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
 					"xpThreshold": 50000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 300000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 1000000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
 		{
 			"id": 30,
 			"name": "Writing",
-			"description": "Creative and technical writing, composition, storytelling. Affects your mana pool and expression. Governs Intelligence, Willpower and Charisma.",
+			"description": "Creative and technical writing, composition, storytelling. Affects your mana pool and expression. Governs Intelligence, Willpower and Personality.",
 			"weights": {
 				"INTELLIGENCE": 0.8,
 				"WILLPOWER": 0.7,
-				"CHARISMA": 0.4
+				"PERSONALITY": 0.4
 			},
 			"daysUntilDecay": 10,
 			"decayRate": 0.015,
@@ -1363,30 +1508,35 @@
 			"unitName": "hours writing",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 5000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
 					"xpThreshold": 50000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 300000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 1000000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
@@ -1407,30 +1557,35 @@
 			"unitName": "hours in wilderness survival",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 5000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
-					"xpThreshold": 30000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"xpThreshold": 50000,
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 150000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
 					"xpThreshold": 500000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
@@ -1452,39 +1607,44 @@
 			"unitName": "successful hunts or fishing sessions",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 5000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
-					"xpThreshold": 30000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"xpThreshold": 50000,
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 150000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
 					"xpThreshold": 500000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
 		{
 			"id": 33,
 			"name": "Animal Handling",
-			"description": "Training, caring for, and managing animals. Governs Charisma, Intelligence and Willpower.",
+			"description": "Training, caring for, and managing animals. Governs Personality, Intelligence and Willpower.",
 			"weights": {
-				"CHARISMA": 0.7,
+				"PERSONALITY": 0.7,
 				"INTELLIGENCE": 0.6,
 				"WILLPOWER": 0.5
 			},
@@ -1496,30 +1656,35 @@
 			"unitName": "hours training or caring for animals",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 5000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
-					"xpThreshold": 40000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"xpThreshold": 50000,
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 200000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 700000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
@@ -1539,30 +1704,35 @@
 			"unitName": "investigations completed or major discoveries",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 5000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
 					"xpThreshold": 50000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 100000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
 					"xpThreshold": 500000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
@@ -1579,25 +1749,35 @@
 			"unitName": "enlightenment achieved",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.0, "divisor": 1.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 1,
-					"exponent": 0.0,
-					"divisor": 1.0
+					"xpThreshold": 2,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
-					"xpThreshold": 2,
-					"exponent": 0.0,
-					"divisor": 1.0
+					"xpThreshold": 3,
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
-				{ "tier": "EXPERT", "xpThreshold": 3, "exponent": 0.0, "divisor": 1.0 },
+				{
+					"tier": "EXPERT",
+					"xpThreshold": 4,
+					"exponent": 1.0,
+					"divisor": 10000.0
+				},
 				{
 					"tier": "MASTER",
 					"xpThreshold": 1000000,
-					"exponent": 1.0,
-					"divisor": 1.0
+					"exponent": 0.0,
+					"divisor": 20000.0
 				}
 			]
 		},
@@ -1614,25 +1794,35 @@
 			"unitName": "clinical deaths survived",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.0, "divisor": 1.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 1,
-					"exponent": 0.0,
-					"divisor": 1.0
+					"xpThreshold": 2,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
-					"xpThreshold": 2,
-					"exponent": 0.0,
-					"divisor": 1.0
+					"xpThreshold": 3,
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
-				{ "tier": "EXPERT", "xpThreshold": 3, "exponent": 0.0, "divisor": 1.0 },
+				{
+					"tier": "EXPERT",
+					"xpThreshold": 4,
+					"exponent": 1.0,
+					"divisor": 10000.0
+				},
 				{
 					"tier": "MASTER",
 					"xpThreshold": 1000000,
 					"exponent": 1.0,
-					"divisor": 1.0
+					"divisor": 20000.0
 				}
 			]
 		},
@@ -1649,25 +1839,35 @@
 			"unitName": "archonic traps escaped",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.0, "divisor": 1.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 1,
-					"exponent": 0.0,
-					"divisor": 1.0
+					"xpThreshold": 2,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
-					"xpThreshold": 2,
-					"exponent": 0.0,
-					"divisor": 1.0
+					"xpThreshold": 3,
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
-				{ "tier": "EXPERT", "xpThreshold": 3, "exponent": 0.0, "divisor": 1.0 },
+				{
+					"tier": "EXPERT",
+					"xpThreshold": 4,
+					"exponent": 1.0,
+					"divisor": 10000.0
+				},
 				{
 					"tier": "MASTER",
 					"xpThreshold": 1000000,
 					"exponent": 1.0,
-					"divisor": 1.0
+					"divisor": 20000.0
 				}
 			]
 		},
@@ -1688,30 +1888,35 @@
 			"unitName": "successful stealth operations or infiltrations",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 3000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
-					"xpThreshold": 20000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"xpThreshold": 50000,
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 100000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 400000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
@@ -1728,79 +1933,89 @@
 			"decayRate": 0.015,
 			"isCustom": false,
 			"inputType": "rep",
-			"xpPerUnit": 50,
+			"xpPerUnit": 500,
 			"unitName": "items memorized or palaces constructed",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 5000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
-					"xpThreshold": 30000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"xpThreshold": 50000,
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 150000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
 					"xpThreshold": 500000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
 		{
 			"id": 40,
 			"name": "Psychonautics",
-			"description": "Exploration of altered states of consciousness - lucid dreaming, astral projection, deep meditation states, psychedelic journeying, hypnagogic navigation. Affects your mana pool and access to non-ordinary reality. Governs Willpower, Intelligence, Luck and Charisma.",
+			"description": "Exploration of altered states of consciousness - lucid dreaming, astral projection, deep meditation states, psychedelic journeying, hypnagogic navigation. Affects your mana pool and access to non-ordinary reality. Governs Willpower, Intelligence, Luck and Personality.",
 			"weights": {
 				"WILLPOWER": 0.9,
 				"INTELLIGENCE": 0.6,
 				"LUCK": 0.7,
-				"CHARISMA": 0.2
+				"PERSONALITY": 0.2
 			},
 			"daysUntilDecay": 5,
 			"decayRate": 0.03,
 			"isCustom": false,
 			"inputType": "event",
-			"xpPerUnit": 500,
+			"xpPerUnit": 1000,
 			"unitName": "journeys or significant altered state experiences",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 5000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
-					"xpThreshold": 30000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"xpThreshold": 50000,
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 150000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
 					"xpThreshold": 500000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
@@ -1821,30 +2036,35 @@
 			"unitName": "verified premonitions or timeline anomalies experienced",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 3000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
-					"xpThreshold": 20000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"xpThreshold": 50000,
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 100000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 400000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
@@ -1861,88 +2081,98 @@
 			"decayRate": 0.03,
 			"isCustom": false,
 			"inputType": "event",
-			"xpPerUnit": 500,
+			"xpPerUnit": 1000,
 			"unitName": "major synchronicities recognized or patterns verified",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 5000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
-					"xpThreshold": 30000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"xpThreshold": 50000,
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 150000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
 					"xpThreshold": 500000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
 		{
 			"id": 43,
 			"name": "Tulpamancy",
-			"description": "Creating autonomous thoughtforms through sustained visualization and belief. Manifesting independent entities from focused intention until they achieve genuine agency. Navigating the paradox between creator and created, ego-dissolution. Affects your mana pool and reality boundaries. Governs Willpower, Intelligence, Charisma and Luck.",
+			"description": "Creating autonomous thoughtforms through sustained visualization and belief. Manifesting independent entities from focused intention until they achieve genuine agency. Navigating the paradox between creator and created, ego-dissolution. Affects your mana pool and reality boundaries. Governs Willpower, Intelligence, Personality and Luck.",
 			"weights": {
 				"WILLPOWER": 0.9,
 				"INTELLIGENCE": 0.7,
-				"CHARISMA": 0.3,
+				"PERSONALITY": 0.3,
 				"LUCK": 0.5
 			},
 			"daysUntilDecay": 3,
 			"decayRate": 0.05,
 			"isCustom": false,
 			"inputType": "hourly",
-			"xpPerUnit": 150,
+			"xpPerUnit": 100,
 			"unitName": "hours spent in active visualization/interaction with tulpa",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 3000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
-					"xpThreshold": 20000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"xpThreshold": 50000,
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 100000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 400000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
 		{
 			"id": 44,
 			"name": "Sensuality",
-			"description": "Physical intimacy, touch, pleasure. The skill of connection (or manipulation) through the body. Governs Charisma, Endurance, Agility and Luck.",
+			"description": "Physical intimacy, touch, pleasure. The skill of connection (or manipulation) through the body. Governs Personality, Endurance, Agility and Luck.",
 			"weights": {
-				"CHARISMA": 0.8,
+				"PERSONALITY": 0.8,
 				"ENDURANCE": 0.7,
 				"AGILITY": 0.6,
 				"LUCK": 0.4
@@ -1951,84 +2181,89 @@
 			"decayRate": 0.03,
 			"isCustom": false,
 			"inputType": "event",
-			"xpPerUnit": 100,
+			"xpPerUnit": 500,
 			"unitName": "sessions",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 3000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
-					"xpThreshold": 20000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"xpThreshold": 50000,
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 100000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 400000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
 		{
 			"id": 45,
 			"name": "Parenting",
-			"description": "Raising children, caregiving, mentoring, knowledge transfer across generations. Teaching life skills and wisdom. Governs Willpower, Intelligence, Charisma and Endurance.",
+			"description": "Raising children, caregiving, mentoring, knowledge transfer across generations. Teaching life skills and wisdom. Governs Willpower, Intelligence, Personality and Endurance.",
 			"weights": {
 				"WILLPOWER": 0.8,
 				"INTELLIGENCE": 0.7,
-				"CHARISMA": 0.6,
+				"PERSONALITY": 0.6,
 				"ENDURANCE": 0.9
 			},
 			"daysUntilDecay": 0,
 			"decayRate": 0.0,
 			"isCustom": false,
 			"inputType": "event",
-			"xpPerUnit": 10000,
+			"xpPerUnit": 20000,
 			"unitName": "major milestones (birth, 10 years, 20 years, adulthood)",
 			"hasCustomTiers": true,
 			"tierDefs": [
 				{
 					"tier": "NOVICE",
-					"xpThreshold": 10000,
-					"exponent": 0.6,
-					"divisor": 8.0
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
 				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 20000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
-					"xpThreshold": 30000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"xpThreshold": 50000,
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 40000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 50000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
@@ -2049,30 +2284,35 @@
 			"unitName": "hours in strategic games or decision-making",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 5000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
-					"xpThreshold": 40000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"xpThreshold": 50000,
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 200000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 800000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
@@ -2093,30 +2333,35 @@
 			"unitName": "hours studying or practicing medicine",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 5000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
 					"xpThreshold": 50000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 300000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 1000000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
@@ -2137,30 +2382,35 @@
 			"unitName": "sessions of use",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 2000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
-					"xpThreshold": 10000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"xpThreshold": 50000,
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 50000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 200000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
@@ -2182,37 +2432,42 @@
 			"unitName": "shots fired or practice rounds",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 5000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
-					"xpThreshold": 30000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"xpThreshold": 50000,
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 150000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
 					"xpThreshold": 500000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
 		{
 			"id": 50,
 			"name": "Engineering",
-			"description": "Construction, architecture, mechanical systems, CAD, infrastructure design. Building permanent structures and complex machines. Governs Intelligence, Agility and Strength.",
+			"description": "Construction, architecture, mechanical systems, CAD, infrastructure design. Building permanent structures and complex machines. Governs Intelligence, Agility and Strength.  Working with computer hardware and electronics goes into this skill.",
 			"weights": {
 				"INTELLIGENCE": 0.9,
 				"AGILITY": 0.5,
@@ -2221,46 +2476,51 @@
 			"daysUntilDecay": 14,
 			"decayRate": 0.01,
 			"isCustom": false,
-			"inputType": "hourly",
-			"xpPerUnit": 100,
-			"unitName": "hours designing or building",
+			"inputType": "rep",
+			"xpPerUnit": 500,
+			"unitName": "projects finished OR hours designing/building",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 5000,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
 					"xpThreshold": 50000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 300000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 1000000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		},
 		{
 			"id": 51,
 			"name": "Neatness",
-			"description": "Ability to maintain neatness in appearence and living conditions, cleanliness and good image. Affects Intelligence, Willpower, Charisma and Luck.",
+			"description": "Ability to maintain neatness in appearence and living conditions, cleanliness and good image. Affects Intelligence, Willpower, Personality and Luck.",
 			"weights": {
 				"INTELLIGENCE": 0.2,
 				"WILLPOWER": 0.4,
-				"CHARISMA": 0.5,
+				"PERSONALITY": 0.5,
 				"LUCK": 0.1
 			},
 			"daysUntilDecay": 1,
@@ -2271,30 +2531,35 @@
 			"unitName": "an act of cleaning your room, getting haircuts, maintaining good hygiene, clothing, laundry, etc",
 			"hasCustomTiers": true,
 			"tierDefs": [
-				{ "tier": "NOVICE", "xpThreshold": 0, "exponent": 0.6, "divisor": 8.0 },
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
 				{
 					"tier": "APPRENTICE",
-					"xpThreshold": 500,
-					"exponent": 0.5,
-					"divisor": 5.7
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
 				},
 				{
 					"tier": "JOURNEYMAN",
-					"xpThreshold": 1000,
-					"exponent": 0.4,
-					"divisor": 3.5
+					"xpThreshold": 50000,
+					"exponent": 0.79,
+					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 5000,
-					"exponent": 0.3,
-					"divisor": 2.8
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
 				},
 				{
 					"tier": "MASTER",
-					"xpThreshold": 10000,
-					"exponent": 0.2,
-					"divisor": 2.2
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
 				}
 			]
 		}
