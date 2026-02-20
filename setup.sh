@@ -11,10 +11,8 @@ command -v git >/dev/null 2>&1 || { echo "Error: git not found. Install it first
 mkdir -p external
 
 # Clone ImGui if not present
-if [ ! -d "external/imgui" ]; then
-    echo "Cloning ImGui..."
-    git submodule add -f https://github.com/ocornut/imgui.git external/imgui
-fi
+echo "Cloning ImGui..."
+git submodule add -f https://github.com/ocornut/imgui.git external/imgui
 
 # Install system dependencies
 # echo ""
@@ -42,6 +40,11 @@ cd build
 cmake ..
 make -j$(nproc)
 cd ..
+
+
+echo "Making Test Guy..."
+./build/bin/skillmenu init Testius\ Guyus
+
 
 echo ""
 echo "=== Setup Complete! ==="

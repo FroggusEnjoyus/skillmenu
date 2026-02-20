@@ -1,5 +1,6 @@
 build/
 .cache/
+external/
 testing/
 gui/assets/*~
 gui/assets/*kra
