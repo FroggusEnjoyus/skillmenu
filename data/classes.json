@@ -111,8 +111,8 @@
 			"name": "Buddha",
 			"description": "Stop, stop, do not talk. The ultimate truth is to not even think.",
 			"favoredAttributes": ["WILLPOWER", "INTELLIGENCE", "ENDURANCE", "LUCK"],
-			"majorSkills": ["Zen", "Meditation/prayer", "Philosophy"],
-			"minorSkills": ["Psychonautics", "Mysticism", "Apophenia"],
+			"majorSkills": ["Zen", "Meditation/prayer"],
+			"minorSkills": [],
 			"requiredSkills": {
 				"Zen": 100.0
 			},

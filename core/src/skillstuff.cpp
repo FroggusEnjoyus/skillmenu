@@ -93,9 +93,9 @@ void CharSheet::addXP(SkillID id, uint32_t xp) {
   float oldLevel = skill.currentLvl;
 
   // Add xp
-  // uint32_t startXP = skill.XP;
   skill.XP += xp * (multiplier + skill.decayMultiplier);
-  // uint32_t endXP = skill.XP;
+  totalXP += xp * (multiplier + skill.decayMultiplier);
+
   // Level accumulation varies across 5 tiers:
   // novice, apprentice, journeyman, expert, master
 

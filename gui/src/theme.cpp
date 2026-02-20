@@ -1,14 +1,14 @@
 #include "Painting.h"
-#include "imgui.h"
 
 void ApplyOblivionTheme() {
   ImGuiStyle &style = ImGui::GetStyle();
   ImVec4 *colors = style.Colors;
+  // style.WindowPadding = ImVec2(100, 100);
 
   // Light parchment color palette (like the screenshot)
-  ImVec4 parchmentBg = ImVec4(0.92f, 0.87f, 0.75f, 1.0f); // Light tan/cream
+  ImVec4 parchmentBg = ImVec4(0.92f, 0.87f, 0.75f, 0.0f); // Light tan/cream
   ImVec4 parchmentDark =
-      ImVec4(0.85f, 0.80f, 0.68f, 1.0f); // Slightly darker parchment
+      ImVec4(0.85f, 0.80f, 0.68f, 0.8f); // Slightly darker parchment
   ImVec4 textColor = ImVec4(0.25f, 0.15f, 0.10f, 1.0f);   // Dark brown text
   ImVec4 redProgress = ImVec4(0.75f, 0.15f, 0.12f, 1.0f); // Oblivion dark red
   ImVec4 beigeProgress =

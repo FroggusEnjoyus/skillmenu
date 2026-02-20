@@ -47,11 +47,13 @@ target_include_directories(skillmenu-gui PRIVATE
 )
 
 find_package(SDL2 REQUIRED)
+find_package(SDL2_image REQUIRED)
 find_package(OpenGL REQUIRED)
 
 target_link_libraries(skillmenu-gui PRIVATE 
   skillmenu-core
   SDL2::SDL2
+  SDL2_image::SDL2_image
   OpenGL::GL
   ${CMAKE_DL_LIBS}  # For dlopen
 )
@@ -59,8 +61,12 @@ target_link_libraries(skillmenu-gui PRIVATE
 # Copy data files to binary directory
 configure_file(${CMAKE_SOURCE_DIR}/data/skills.json ${CMAKE_RUNTIME_OUTPUT_DIRECTORY}/skills.json COPYONLY)
 configure_file(${CMAKE_SOURCE_DIR}/data/classes.json ${CMAKE_RUNTIME_OUTPUT_DIRECTORY}/classes.json COPYONLY)
+configure_file(${CMAKE_SOURCE_DIR}/data/config.json ${CMAKE_RUNTIME_OUTPUT_DIRECTORY}/config.json COPYONLY)
+
 configure_file(${CMAKE_SOURCE_DIR}/gui/assets/Kingthings\ Petrock.ttf 
                ${CMAKE_RUNTIME_OUTPUT_DIRECTORY}/assets/Kingthings\ Petrock.ttf COPYONLY)
 configure_file(${CMAKE_SOURCE_DIR}/gui/assets/Kingthings\ Petrock\ light.ttf 
                ${CMAKE_RUNTIME_OUTPUT_DIRECTORY}/assets/Kingthings\ Petrock\ light.ttf COPYONLY)
 
+configure_file(${CMAKE_SOURCE_DIR}/gui/assets/skillmenuBG.png 
+               ${CMAKE_RUNTIME_OUTPUT_DIRECTORY}/assets/skillmenuBG.png COPYONLY)

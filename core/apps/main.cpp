@@ -1,5 +1,4 @@
 #include "House.h"
-#include <filesystem>
 
 std::filesystem::path getExecutableDir() {
   return std::filesystem::canonical("/proc/self/exe").parent_path();
@@ -63,11 +62,13 @@ int main(int argc, char *argv[]) {
     printUsage();
     return 1;
   }
-
+  Config config;
   auto exeDir = std::filesystem::path(argv[0]).parent_path();
-  std::string charsheetPath = (exeDir / "charsheet.json").string();
-  std::string classesPath = (exeDir / "classes.json").string();
-  std::string skillsPath = (exeDir / "skills.json").string();
+  loadConfig(config, exeDir);
+
+  std::string charsheetPath = config.charSheetPath;
+  std::string classesPath = config.classesPath;
+  std::string skillsPath = config.skillsPath;
 
   std::string command = argv[1];
 

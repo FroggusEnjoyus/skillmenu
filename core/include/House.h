@@ -5,6 +5,7 @@
 #include <cmath>
 #include <cstdint>
 #include <cstdio>
+#include <filesystem>
 #include <fstream>
 #include <iostream>
 #include <nlohmann/json.hpp>
@@ -61,6 +62,14 @@ struct StatModifier {
 using SkillID = uint16_t;
 using ClassID = uint16_t;
 
+struct Config {
+  std::string charSheetPath;
+  std::string skillsPath;
+  std::string classesPath;
+};
+void saveConfig(const Config &cfg, const std::filesystem::path &exeDir);
+bool loadConfig(Config &cfg, const std::filesystem::path &exeDir);
+
 struct Attribute {
   AttributeID ID;
   std::string name;
@@ -87,11 +96,11 @@ struct TierDef {
 
 static const std::array<TierDef, 5> globalTiers = {{
     //----------tier, xpThreshold, exponent, divisor
-    {SkillTier::NOVICE, 0, 0.6f, 8.0f},
-    {SkillTier::APPRENTICE, 5000, 0.5f, 5.7f},
-    {SkillTier::JOURNEYMAN, 25000, 0.4f, 3.5f},
-    {SkillTier::EXPERT, 80000, 0.3f, 2.8f},
-    {SkillTier::MASTER, 200000, 0.2f, 2.2f},
+    {SkillTier::NOVICE, 1, 0.71f, 26.0f},
+    {SkillTier::APPRENTICE, 10000, 0.74f, 114.0f},
+    {SkillTier::JOURNEYMAN, 50000, 0.75f, 570.0f},
+    {SkillTier::EXPERT, 250000, 1.0f, 10000.0f},
+    {SkillTier::MASTER, 500000, 1.0f, 20000.0f},
 }};
 
 enum class XPInputType { HOURLY, REP, EVENT };
@@ -125,6 +134,7 @@ struct Skill {
   std::chrono::system_clock::time_point lastActivity;
 
   bool isMajor;
+  bool isMinor;
 };
 
 struct Perk {
@@ -136,6 +146,7 @@ struct Perk {
 };
 
 struct PlayerClass {
+
   uint16_t ID;
 
   std::string name;
@@ -151,6 +162,7 @@ struct PlayerClass {
   std::unordered_map<SkillID, float> requiredSkills, skillLvl;
 
   std::vector<Perk> classPerks;
+  bool isCustom = false;
 };
 
 class CharSheet {
@@ -160,6 +172,7 @@ public:
   std::array<Attribute, static_cast<size_t>(AttributeID::COUNT)> attributes;
   std::vector<Skill> skills;
 
+  uint32_t totalXP;
   // Skill stuff
   void addXP(SkillID id, uint32_t xp);
   void applyDecay(std::chrono::system_clock::time_point now);
@@ -206,6 +219,10 @@ private:
 };
 
 // helper functions
+void saveClassRegistry(const std::string &path, const CharSheet &sheet);
+std::vector<Skill> loadSkillDefinitions(const std::string &path);
+void saveSkillDefinitions(const std::vector<Skill> &skills,
+                          const std::string &path);
 
 SkillTier parseSkillTier(const std::string &name);
 AttributeID parseAttrName(const std::string &name);

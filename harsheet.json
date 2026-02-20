@@ -1,0 +1,3073 @@
+{
+  "PlayerName": "Testius Guyus",
+  "activeClassID": 0,
+  "activeClassName": "Commoner",
+  "attributes": [
+    {
+      "baseValue": 10,
+      "calculatedValue": 10,
+      "description": "Physical strength. Determines ability to lift heavy objects, total carry capacity. Affects melee damage and protection, total health and stamina pools.",
+      "id": 0,
+      "name": "Strength"
+    },
+    {
+      "baseValue": 10,
+      "calculatedValue": 10,
+      "description": "Mental capacity and fortitude, wisdom and ability to use it. Problem-solving and analytical finesse. Creativity. Memory. Affects total mana pool.",
+      "id": 1,
+      "name": "Intelligence"
+    },
+    {
+      "baseValue": 10,
+      "calculatedValue": 10,
+      "description": "Mental discipline and resolve. Resistance to temptation, ability to maintain focus under duress, ego strength or permeability. Determines capacity to hold contradictions and endure psychological strain. Affects total mana and stamina pools, and regeneration speed.",
+      "id": 2,
+      "name": "Willpower"
+    },
+    {
+      "baseValue": 10,
+      "calculatedValue": 10,
+      "description": "Dexterity, coordination, fine motor control. Determines speed of complex movements, balance, and manual precision. Affects dodge chance, fall damage reduction, initiative and stamina recovery.",
+      "id": 3,
+      "name": "Agility"
+    },
+    {
+      "baseValue": 10,
+      "calculatedValue": 10,
+      "description": "Raw velocity and reaction time. Determines movement speed, reflexes, and ability to act first. Affects attack speed and initiative, quick decision-making.",
+      "id": 4,
+      "name": "Speed"
+    },
+    {
+      "baseValue": 10,
+      "calculatedValue": 40,
+      "description": "Stamina, resilience, ability to sustain effort over time. Resistance to physical exhaustion and environmental hazards. Determines pain tolerance and recovery speed. Affects total health and stamina pools, recovery time, carry capacity.",
+      "id": 5,
+      "name": "Endurance"
+    },
+    {
+      "baseValue": 10,
+      "calculatedValue": 10,
+      "description": "Social magnetism, persuasive ability, force of personality. Determines effectiveness in social interactions, leadership capacity, and ability to influence others. Affects NPC reactions and negotiation outcomes.",
+      "id": 6,
+      "name": "Personality"
+    },
+    {
+      "baseValue": 10,
+      "calculatedValue": 10,
+      "description": "Fortune, synchronicity, reality's bias toward favorable outcomes. Determines critical hit chance, loot quality, and probability of beneficial coincidences. The universe's willingness to bend in your direction. Affects all random outcomes.",
+      "id": 7,
+      "name": "Luck"
+    }
+  ],
+  "classLVL": 0,
+  "skills": [
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 5,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.07999999821186066,
+      "description": "Running, rowing, hiking, etc, active movement. Affects your physique and cardio, your health and stamina pool. Governs speed, agility, endurance and strength.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 0,
+      "inputType": "rep",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": true,
+      "lastActivity": -1,
+      "name": "Athletics",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "meters jogged, hiked, rowed",
+      "weights": {
+        "AGILITY": 0.6000000238418579,
+        "ENDURANCE": 0.5,
+        "SPEED": 0.8999999761581421,
+        "STRENGTH": 0.30000001192092896
+      },
+      "xp": 0,
+      "xpPerUnit": 1
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 5,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.07999999821186066,
+      "description": "Jumping, balance, performing acrobatic acts; affects your ability to stay on your feet, lessens fall damage, booosts your stamina and health pools. Governs Agility, Speed, Endurance and Strength.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 1,
+      "inputType": "rep",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Acrobatics",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "excercise",
+      "weights": {
+        "AGILITY": 1.0,
+        "ENDURANCE": 0.30000001192092896,
+        "SPEED": 0.800000011920929,
+        "STRENGTH": 0.20000000298023224
+      },
+      "xp": 0,
+      "xpPerUnit": 50
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 4,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.05000000074505806,
+      "description": "Picking up heavy things, and then putting them back down. Affects your stamina and health pools, boosts unarmed meelee damage. Governs Strength, Endurance and Willpower.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 2,
+      "inputType": "rep",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Lifting",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "rep of weight",
+      "weights": {
+        "ENDURANCE": 0.6000000238418579,
+        "STRENGTH": 1.0,
+        "WILLPOWER": 0.30000001192092896
+      },
+      "xp": 0,
+      "xpPerUnit": 50
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 5,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.07999999821186066,
+      "description": "Martial arts with focus on punching (Boxing, Muai Thai, Kickboxing, Karate, MMA, etc). Boosts unarmed meelee damage a lot, affects health pool and stamina pool. Applies unarmored protection. Governs Strength, Agility, Endurance, Willpower and Intelligence.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 3,
+      "inputType": "hourly",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Hand-to-hand",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "hour",
+      "weights": {
+        "AGILITY": 0.800000011920929,
+        "ENDURANCE": 0.800000011920929,
+        "INTELLIGENCE": 0.20000000298023224,
+        "STRENGTH": 0.800000011920929,
+        "WILLPOWER": 0.5
+      },
+      "xp": 0,
+      "xpPerUnit": 500
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 5,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.07999999821186066,
+      "description": "Martial arts with focus on wrestling and utilizing own bodyweight (Wrestling, Jiu-jitsu, Sumo, MMA, etc). Affects unarmed meelee damage, health and stamina pools. Applies unarmored protection. Governs Strength, Endurance, Willpower, Agility, and Intelligence.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 4,
+      "inputType": "hourly",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Wrestling",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "hour",
+      "weights": {
+        "AGILITY": 0.800000011920929,
+        "ENDURANCE": 0.800000011920929,
+        "INTELLIGENCE": 0.20000000298023224,
+        "STRENGTH": 0.800000011920929,
+        "WILLPOWER": 0.5
+      },
+      "xp": 0,
+      "xpPerUnit": 500
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 5,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.019999999552965164,
+      "description": "Playing a musical instrument. Affects your mana pool and your ability to play music and memorize melodies and instruments. Governs Intelligence, Willpower, Agility (finger dexterity), Personality and Luck.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 5,
+      "inputType": "hourly",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Bardcraft",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "hour",
+      "weights": {
+        "AGILITY": 0.3499999940395355,
+        "INTELLIGENCE": 0.5,
+        "LUCK": 0.10000000149011612,
+        "PERSONALITY": 0.4000000059604645,
+        "WILLPOWER": 0.30000001192092896
+      },
+      "xp": 0,
+      "xpPerUnit": 100
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 5,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.019999999552965164,
+      "description": "Ability to sing. Affects your mana pool and your ability to sing songs and memorize lyrics and melodies. Governs Intelligence, Willpower, Personality and Luck. Boosts endurance and stamina pool a bit.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 6,
+      "inputType": "hourly",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Song",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "hour",
+      "weights": {
+        "ENDURANCE": 0.10000000149011612,
+        "INTELLIGENCE": 0.5,
+        "LUCK": 0.10000000149011612,
+        "PERSONALITY": 0.699999988079071,
+        "WILLPOWER": 0.30000001192092896
+      },
+      "xp": 0,
+      "xpPerUnit": 100
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 5,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.019999999552965164,
+      "description": "Ability to dance. Affects your stamina and mana pools and your ability to dance and memorize movements. Governs Willpower, Agility, Intelligence, Personality and Luck. Boosts endurance and stamina pool.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 7,
+      "inputType": "hourly",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Dance",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "hour",
+      "weights": {
+        "AGILITY": 0.5,
+        "ENDURANCE": 0.30000001192092896,
+        "INTELLIGENCE": 0.30000001192092896,
+        "LUCK": 0.10000000149011612,
+        "PERSONALITY": 0.6000000238418579,
+        "WILLPOWER": 0.30000001192092896
+      },
+      "xp": 0,
+      "xpPerUnit": 500
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 10,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.019999999552965164,
+      "description": "Abstract and applied math. Affects your mana pool. Ability to shape abstractions and ideas into computative analytic systems, conduct research. Governs Intelligence, Willpower and Luck.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 8,
+      "inputType": "rep",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Mathematics",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "average difficulty math problems solved OR hours studied",
+      "weights": {
+        "INTELLIGENCE": 1.0,
+        "LUCK": 0.20000000298023224,
+        "WILLPOWER": 0.800000011920929
+      },
+      "xp": 0,
+      "xpPerUnit": 500
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 10,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.019999999552965164,
+      "description": "Applied sciences. Affects your mana pool. Ability to apply mathematical models onlo real-world phenomena, conduct research and experiment. Governs Intelligence, Willpower, Endurance and Luck.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 9,
+      "inputType": "rep",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Applied sciences (Physics, Chemistry, Biology, etc)",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "problems solved OR hours studied",
+      "weights": {
+        "ENDURANCE": 0.20000000298023224,
+        "INTELLIGENCE": 0.8999999761581421,
+        "LUCK": 0.10000000149011612,
+        "WILLPOWER": 0.8999999761581421
+      },
+      "xp": 0,
+      "xpPerUnit": 100
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 10,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.019999999552965164,
+      "description": "Speaking the language of computers. Affects your mana pool. Ability to translate human ideas and abstractions into code readable by compilers. Governs Intelligence, Willpower, Endurance and Luck. More software-oriented, including low-level programming.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 10,
+      "inputType": "hourly",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Programming",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "hours spent programming and scripting",
+      "weights": {
+        "ENDURANCE": 0.20000000298023224,
+        "INTELLIGENCE": 0.8999999761581421,
+        "LUCK": 0.10000000149011612,
+        "WILLPOWER": 0.8999999761581421
+      },
+      "xp": 0,
+      "xpPerUnit": 100
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 0,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.0,
+      "description": "Ability to speak and understand multiple languages. Affects your mana pool. Governs Intelligence, Willpower, Personality and Luck.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 11,
+      "inputType": "event",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Polyglotism",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "learned languages on at least conversational level (B1-B2)",
+      "weights": {
+        "INTELLIGENCE": 0.699999988079071,
+        "LUCK": 0.699999988079071,
+        "PERSONALITY": 0.699999988079071,
+        "WILLPOWER": 0.8999999761581421
+      },
+      "xp": 0,
+      "xpPerUnit": 10000
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 7,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.014999999664723873,
+      "description": "Painting, drawing, 3D modeling, animation, digital art. Affects your mana pool and ability to create visual representations. Governs Intelligence, Agility, Personality and Willpower.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 12,
+      "inputType": "hourly",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Visual Arts",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "hours creating art",
+      "weights": {
+        "AGILITY": 0.20000000298023224,
+        "INTELLIGENCE": 0.699999988079071,
+        "PERSONALITY": 0.30000001192092896,
+        "WILLPOWER": 0.6000000238418579
+      },
+      "xp": 0,
+      "xpPerUnit": 100
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 5,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.019999999552965164,
+      "description": "Acting, lying, deception, disguise, forgery. Affects your ability to deceive and perform. Governs Personality, Intelligence, Agility and Luck.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 13,
+      "inputType": "event",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Trickery",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "successful deceptions or performances",
+      "weights": {
+        "AGILITY": 0.30000001192092896,
+        "INTELLIGENCE": 0.699999988079071,
+        "LUCK": 0.5,
+        "PERSONALITY": 0.800000011920929
+      },
+      "xp": 0,
+      "xpPerUnit": 100
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 7,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.019999999552965164,
+      "description": "Comedy, wit, timing, making people laugh. Affects your mana pool and social influence. Governs Personality, Intelligence and Luck.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 14,
+      "inputType": "event",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Humor",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "successful jokes or comedic performances",
+      "weights": {
+        "INTELLIGENCE": 0.6000000238418579,
+        "LUCK": 0.4000000059604645,
+        "PERSONALITY": 0.8999999761581421
+      },
+      "xp": 0,
+      "xpPerUnit": 50
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 14,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.009999999776482582,
+      "description": "Money-making through any means - investing, business, trading, entrepreneurship. Affects your influence and resources. Governs Intelligence, Personality, Willpower and Luck.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 15,
+      "inputType": "rep",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Mercantilism",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "currency earned (1 XP per USD)",
+      "weights": {
+        "INTELLIGENCE": 0.800000011920929,
+        "LUCK": 0.8999999761581421,
+        "PERSONALITY": 0.699999988079071,
+        "WILLPOWER": 0.6000000238418579
+      },
+      "xp": 0,
+      "xpPerUnit": 1
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 7,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.014999999664723873,
+      "description": "Occult practices, rituals, spiritual exploration, esoteric knowledge and spiritual awareness. Affects your mana pool. Governs Willpower, Intelligence, Luck and Personality.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 16,
+      "inputType": "event",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Mysticism",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "rituals or deep mystical practices conducted",
+      "weights": {
+        "INTELLIGENCE": 0.699999988079071,
+        "LUCK": 0.6000000238418579,
+        "PERSONALITY": 0.30000001192092896,
+        "WILLPOWER": 0.8999999761581421
+      },
+      "xp": 0,
+      "xpPerUnit": 500
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 3,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.05000000074505806,
+      "description": "Meditation, prayer, mindfulness practices. Affects your mana and stamina pools, mental resilience. Governs Willpower, Endurance and Intelligence.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 17,
+      "inputType": "hourly",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Meditation/prayer",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "hours in meditation or deep prayer",
+      "weights": {
+        "ENDURANCE": 0.4000000059604645,
+        "INTELLIGENCE": 0.30000001192092896,
+        "WILLPOWER": 1.0
+      },
+      "xp": 0,
+      "xpPerUnit": 150
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 7,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.019999999552965164,
+      "description": "Managing people, delegating, inspiring teams, organizational command. Affects your influence and social reach. Governs Personality, Intelligence, Willpower.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 18,
+      "inputType": "hourly",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Leadership",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "hours spent in leadership roles",
+      "weights": {
+        "INTELLIGENCE": 0.699999988079071,
+        "PERSONALITY": 0.8999999761581421,
+        "WILLPOWER": 0.800000011920929
+      },
+      "xp": 0,
+      "xpPerUnit": 100
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 14,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.009999999776482582,
+      "description": "Operating vehicles - cars, motorcycles, trucks. Affects reaction time and spatial awareness. Governs Agility, Speed, Intelligence and Luck.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 19,
+      "inputType": "rep",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": true,
+      "lastActivity": -1,
+      "name": "Driving",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "10 km driven",
+      "weights": {
+        "AGILITY": 0.6000000238418579,
+        "INTELLIGENCE": 0.4000000059604645,
+        "LUCK": 0.30000001192092896,
+        "SPEED": 0.5
+      },
+      "xp": 0,
+      "xpPerUnit": 100
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 7,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.029999999329447746,
+      "description": "Video games, board games, strategic/competitive gaming. Affects reaction time and strategic thinking. Governs Intelligence, Agility, Speed and Luck.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 20,
+      "inputType": "hourly",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": true,
+      "lastActivity": -1,
+      "name": "Gaming",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "hours gaming",
+      "weights": {
+        "AGILITY": 0.4000000059604645,
+        "INTELLIGENCE": 0.5,
+        "LUCK": 0.4000000059604645,
+        "SPEED": 0.4000000059604645
+      },
+      "xp": 0,
+      "xpPerUnit": 80
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 14,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.004999999888241291,
+      "description": "Reading books, articles, literature. Affects your mana pool and knowledge retention. Governs Intelligence, Willpower.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 21,
+      "inputType": "event",
+      "isCustom": false,
+      "isMajor": true,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Reading",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "books completed",
+      "weights": {
+        "INTELLIGENCE": 0.699999988079071,
+        "WILLPOWER": 0.5
+      },
+      "xp": 0,
+      "xpPerUnit": 500
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 7,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.019999999552965164,
+      "description": "Persuasion, debate, argumentation, seduction, and social manipulation. Affects your ability to convince, seduce, and win arguments. Governs Personality, Intelligence and Willpower.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 22,
+      "inputType": "event",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Rhetoric",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "successful persuasions or debates",
+      "weights": {
+        "INTELLIGENCE": 0.699999988079071,
+        "PERSONALITY": 0.8999999761581421,
+        "WILLPOWER": 0.5
+      },
+      "xp": 0,
+      "xpPerUnit": 100
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 7,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.019999999552965164,
+      "description": "Threatening presence, asserting dominance, instilling fear. Affects your ability to control through force of will. Governs Strength, Personality and Willpower.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 23,
+      "inputType": "event",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Intimidation",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "successful intimidations",
+      "weights": {
+        "PERSONALITY": 0.699999988079071,
+        "STRENGTH": 0.6000000238418579,
+        "WILLPOWER": 0.800000011920929
+      },
+      "xp": 0,
+      "xpPerUnit": 100
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 7,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.019999999552965164,
+      "description": "Meal preparation, culinary arts, recipe creation. Affects health recovery and satisfaction. Governs Intelligence, Agility and Endurance.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 24,
+      "inputType": "event",
+      "isCustom": false,
+      "isMajor": true,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Cooking",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "meals prepared",
+      "weights": {
+        "AGILITY": 0.6000000238418579,
+        "ENDURANCE": 0.30000001192092896,
+        "INTELLIGENCE": 0.5
+      },
+      "xp": 0,
+      "xpPerUnit": 200
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 10,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.014999999664723873,
+      "description": "Woodworking, metalwork, general making and repair. Creating physical objects with your hands. Governs Intelligence, Agility and Strength.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 25,
+      "inputType": "hourly",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Crafting",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "hours crafting",
+      "weights": {
+        "AGILITY": 0.699999988079071,
+        "INTELLIGENCE": 0.6000000238418579,
+        "STRENGTH": 0.4000000059604645
+      },
+      "xp": 0,
+      "xpPerUnit": 100
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 10,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.014999999664723873,
+      "description": "Sewing, fashion design, garment creation and repair. Governs Agility, Intelligence and Personality.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 26,
+      "inputType": "hourly",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Tailoring",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "hours sewing/designing",
+      "weights": {
+        "AGILITY": 0.800000011920929,
+        "INTELLIGENCE": 0.5,
+        "PERSONALITY": 0.4000000059604645
+      },
+      "xp": 0,
+      "xpPerUnit": 100
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 14,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.009999999776482582,
+      "description": "Plant cultivation, agriculture, landscaping. Governs Intelligence, Endurance and Luck.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 27,
+      "inputType": "hourly",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Gardening",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "hours gardening",
+      "weights": {
+        "ENDURANCE": 0.6000000238418579,
+        "INTELLIGENCE": 0.5,
+        "LUCK": 0.4000000059604645
+      },
+      "xp": 0,
+      "xpPerUnit": 80
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 14,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.004999999888241291,
+      "description": "Historical knowledge, understanding of past civilizations and events. Affects your mana pool. Governs Intelligence and Willpower.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 28,
+      "inputType": "hourly",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "History",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "hours studying history",
+      "weights": {
+        "INTELLIGENCE": 0.800000011920929,
+        "WILLPOWER": 0.5
+      },
+      "xp": 0,
+      "xpPerUnit": 100
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 14,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.009999999776482582,
+      "description": "Abstract thinking, ethics, metaphysics, logical reasoning. Affects your mana pool and wisdom. Governs Intelligence, Willpower and Luck.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 29,
+      "inputType": "hourly",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Philosophy",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "hours studying philosophy",
+      "weights": {
+        "INTELLIGENCE": 0.8999999761581421,
+        "LUCK": 0.30000001192092896,
+        "WILLPOWER": 0.699999988079071
+      },
+      "xp": 0,
+      "xpPerUnit": 100
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 10,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.014999999664723873,
+      "description": "Creative and technical writing, composition, storytelling. Affects your mana pool and expression. Governs Intelligence, Willpower and Personality.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 30,
+      "inputType": "hourly",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Writing",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "hours writing",
+      "weights": {
+        "INTELLIGENCE": 0.800000011920929,
+        "PERSONALITY": 0.4000000059604645,
+        "WILLPOWER": 0.699999988079071
+      },
+      "xp": 0,
+      "xpPerUnit": 100
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 10,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.019999999552965164,
+      "description": "Wilderness navigation, foraging, shelter building, fire making. Governs Intelligence, Endurance and Luck.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 31,
+      "inputType": "hourly",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Survival",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "hours in wilderness survival",
+      "weights": {
+        "ENDURANCE": 0.800000011920929,
+        "INTELLIGENCE": 0.6000000238418579,
+        "LUCK": 0.5
+      },
+      "xp": 0,
+      "xpPerUnit": 150
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 10,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.019999999552965164,
+      "description": "Tracking, stalking, hunting animals, fishing. Governs Agility, Endurance, Intelligence and Luck.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 32,
+      "inputType": "event",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Hunting",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "successful hunts or fishing sessions",
+      "weights": {
+        "AGILITY": 0.699999988079071,
+        "ENDURANCE": 0.6000000238418579,
+        "INTELLIGENCE": 0.5,
+        "LUCK": 0.4000000059604645
+      },
+      "xp": 0,
+      "xpPerUnit": 300
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 7,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.019999999552965164,
+      "description": "Training, caring for, and managing animals. Governs Personality, Intelligence and Willpower.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 33,
+      "inputType": "hourly",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Animal Handling",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "hours training or caring for animals",
+      "weights": {
+        "INTELLIGENCE": 0.6000000238418579,
+        "PERSONALITY": 0.699999988079071,
+        "WILLPOWER": 0.5
+      },
+      "xp": 0,
+      "xpPerUnit": 100
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 10,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.014999999664723873,
+      "description": "Research, detective work, analysis, connecting clues. Affects your ability to uncover hidden information. Governs Intelligence and Willpower.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 34,
+      "inputType": "event",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Investigation",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "investigations completed or major discoveries",
+      "weights": {
+        "INTELLIGENCE": 0.8999999761581421,
+        "WILLPOWER": 0.6000000238418579
+      },
+      "xp": 0,
+      "xpPerUnit": 1000
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 0,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.0,
+      "description": "The path to enlightenment and non-dualism. Transcends understanding. Doesn't govern any attributes. Only one event matters: achieving enlightenment.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 35,
+      "inputType": "event",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Zen",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 2
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 3
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 4
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 0.0,
+          "tier": "MASTER",
+          "xpThreshold": 1000000
+        }
+      ],
+      "unitName": "enlightenment achieved",
+      "weights": null,
+      "xp": 0,
+      "xpPerUnit": 1000000
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 0,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.0,
+      "description": "Having survived clinical death and returned. Transcends mortality. Doesn't govern any attributes. Only one event matters: surviving death itself.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 36,
+      "inputType": "event",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Resurrection",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 2
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 3
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 4
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 1000000
+        }
+      ],
+      "unitName": "clinical deaths survived",
+      "weights": null,
+      "xp": 0,
+      "xpPerUnit": 1000000
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 0,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.0,
+      "description": "Having escaped existance itself, becoming unborn. Transcends existance. Doesn't govern any attributes. Only one event matters: escaping the archonic trap and this manifold with it.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 37,
+      "inputType": "event",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Escape",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 2
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 3
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 4
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 1000000
+        }
+      ],
+      "unitName": "archonic traps escaped",
+      "weights": null,
+      "xp": 0,
+      "xpPerUnit": 1000000
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 7,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.019999999552965164,
+      "description": "Moving unseen, silent operation, concealment. Affects your ability to avoid detection and move through spaces unnoticed. Governs Agility, Speed and Intelligence.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 38,
+      "inputType": "event",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Stealth",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "successful stealth operations or infiltrations",
+      "weights": {
+        "AGILITY": 0.800000011920929,
+        "INTELLIGENCE": 0.5,
+        "SPEED": 0.6000000238418579
+      },
+      "xp": 0,
+      "xpPerUnit": 100
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 10,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.014999999664723873,
+      "description": "Method of Loci - constructing mental spatial architectures to store and retrieve information. Weaponized spatial reasoning for perfect recall. Affects your mana pool and memory retention. Governs Intelligence, Willpower and Luck.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 39,
+      "inputType": "rep",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Memory Palace",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "items memorized or palaces constructed",
+      "weights": {
+        "INTELLIGENCE": 0.8999999761581421,
+        "LUCK": 0.30000001192092896,
+        "WILLPOWER": 0.699999988079071
+      },
+      "xp": 0,
+      "xpPerUnit": 500
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 5,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.029999999329447746,
+      "description": "Exploration of altered states of consciousness - lucid dreaming, astral projection, deep meditation states, psychedelic journeying, hypnagogic navigation. Affects your mana pool and access to non-ordinary reality. Governs Willpower, Intelligence, Luck and Personality.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 40,
+      "inputType": "event",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Psychonautics",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "journeys or significant altered state experiences",
+      "weights": {
+        "INTELLIGENCE": 0.6000000238418579,
+        "LUCK": 0.699999988079071,
+        "PERSONALITY": 0.20000000298023224,
+        "WILLPOWER": 0.8999999761581421
+      },
+      "xp": 0,
+      "xpPerUnit": 1000
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 7,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.02500000037252903,
+      "description": "Temporal displacement and non-linear time perception. Experiencing déjà vu loops, verified premonitions, retrocausality. The boundary between past/present/future becomes permeable. Affects your mana pool and temporal navigation. Governs Luck, Intelligence and Willpower.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 41,
+      "inputType": "event",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Chronesthesia",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "verified premonitions or timeline anomalies experienced",
+      "weights": {
+        "INTELLIGENCE": 0.699999988079071,
+        "LUCK": 0.8999999761581421,
+        "WILLPOWER": 0.800000011920929
+      },
+      "xp": 0,
+      "xpPerUnit": 1000
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 5,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.029999999329447746,
+      "description": "Pattern recognition beyond sanity. Seeing connections that shouldn't exist but do, synchronicities that verify, conspiracies that turn out real. Reading reality's source code through coincidence. The skill of holding contradictions until the universe resolves them. Affects your mana pool and pattern perception. Governs Intelligence, Luck and Willpower. May be misinterpreted as delusions or schizophrenia.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 42,
+      "inputType": "event",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Apophenia",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "major synchronicities recognized or patterns verified",
+      "weights": {
+        "INTELLIGENCE": 0.8999999761581421,
+        "LUCK": 0.800000011920929,
+        "WILLPOWER": 0.699999988079071
+      },
+      "xp": 0,
+      "xpPerUnit": 1000
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 3,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.05000000074505806,
+      "description": "Creating autonomous thoughtforms through sustained visualization and belief. Manifesting independent entities from focused intention until they achieve genuine agency. Navigating the paradox between creator and created, ego-dissolution. Affects your mana pool and reality boundaries. Governs Willpower, Intelligence, Personality and Luck.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 43,
+      "inputType": "hourly",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Tulpamancy",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "hours spent in active visualization/interaction with tulpa",
+      "weights": {
+        "INTELLIGENCE": 0.699999988079071,
+        "LUCK": 0.5,
+        "PERSONALITY": 0.30000001192092896,
+        "WILLPOWER": 0.8999999761581421
+      },
+      "xp": 0,
+      "xpPerUnit": 100
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 7,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.029999999329447746,
+      "description": "Physical intimacy, touch, pleasure. The skill of connection (or manipulation) through the body. Governs Personality, Endurance, Agility and Luck.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 44,
+      "inputType": "event",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Sensuality",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "sessions",
+      "weights": {
+        "AGILITY": 0.6000000238418579,
+        "ENDURANCE": 0.699999988079071,
+        "LUCK": 0.4000000059604645,
+        "PERSONALITY": 0.800000011920929
+      },
+      "xp": 0,
+      "xpPerUnit": 500
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 0,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.0,
+      "description": "Raising children, caregiving, mentoring, knowledge transfer across generations. Teaching life skills and wisdom. Governs Willpower, Intelligence, Personality and Endurance.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 45,
+      "inputType": "event",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Parenting",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "major milestones (birth, 10 years, 20 years, adulthood)",
+      "weights": {
+        "ENDURANCE": 0.8999999761581421,
+        "INTELLIGENCE": 0.699999988079071,
+        "PERSONALITY": 0.6000000238418579,
+        "WILLPOWER": 0.800000011920929
+      },
+      "xp": 0,
+      "xpPerUnit": 20000
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 10,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.014999999664723873,
+      "description": "Chess, military strategy, game theory, complex decision-making under uncertainty. Pattern prediction and opponent modeling. Governs Intelligence, Willpower and Luck.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 46,
+      "inputType": "hourly",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Strategic Thinking",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "hours in strategic games or decision-making",
+      "weights": {
+        "INTELLIGENCE": 0.8999999761581421,
+        "LUCK": 0.5,
+        "WILLPOWER": 0.699999988079071
+      },
+      "xp": 0,
+      "xpPerUnit": 100
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 14,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.009999999776482582,
+      "description": "Diagnosis, treatment, first aid, herbalism, anatomy knowledge. Emergency care and long-term healing. Governs Intelligence, Willpower and Agility.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 47,
+      "inputType": "hourly",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Medicine",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "hours studying or practicing medicine",
+      "weights": {
+        "AGILITY": 0.5,
+        "INTELLIGENCE": 0.8999999761581421,
+        "WILLPOWER": 0.699999988079071
+      },
+      "xp": 0,
+      "xpPerUnit": 100
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 1,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.10000000149011612,
+      "description": "Alcohol, drugs, tobacco - navigation of altered states through chemical means. Tolerance building and harm reduction. Negatively affects attributes but XP is XP. Governs Endurance and Willpower (negatively), Luck.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 48,
+      "inputType": "event",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Substance Use",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "sessions of use",
+      "weights": {
+        "ENDURANCE": -0.30000001192092896,
+        "LUCK": 0.20000000298023224,
+        "WILLPOWER": -0.4000000059604645
+      },
+      "xp": 0,
+      "xpPerUnit": 50
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 10,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.019999999552965164,
+      "description": "Firearms, archery, thrown weapons, ranged combat precision. Breath control and targeting under pressure. Governs Agility, Intelligence, Willpower and Luck.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 49,
+      "inputType": "rep",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Marksmanship",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "shots fired or practice rounds",
+      "weights": {
+        "AGILITY": 0.800000011920929,
+        "INTELLIGENCE": 0.5,
+        "LUCK": 0.4000000059604645,
+        "WILLPOWER": 0.6000000238418579
+      },
+      "xp": 0,
+      "xpPerUnit": 5
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 14,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.009999999776482582,
+      "description": "Construction, architecture, mechanical systems, CAD, infrastructure design. Building permanent structures and complex machines. Governs Intelligence, Agility and Strength.  Working with computer hardware and electronics goes into this skill.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 50,
+      "inputType": "rep",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Engineering",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "projects finished OR hours designing/building",
+      "weights": {
+        "AGILITY": 0.5,
+        "INTELLIGENCE": 0.8999999761581421,
+        "STRENGTH": 0.4000000059604645
+      },
+      "xp": 0,
+      "xpPerUnit": 500
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 1,
+      "decayMultiplier": 0.0,
+      "decayRate": 0.004999999888241291,
+      "description": "Ability to maintain neatness in appearence and living conditions, cleanliness and good image. Affects Intelligence, Willpower, Personality and Luck.",
+      "firstActivity": 492117,
+      "hasCustomTiers": true,
+      "id": 51,
+      "inputType": "event",
+      "isCustom": false,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Neatness",
+      "tier": 0,
+      "tierDefs": [
+        {
+          "divisor": 26.0,
+          "exponent": 0.7099999785423279,
+          "tier": "NOVICE",
+          "xpThreshold": 1
+        },
+        {
+          "divisor": 114.0,
+          "exponent": 0.7400000095367432,
+          "tier": "APPRENTICE",
+          "xpThreshold": 10000
+        },
+        {
+          "divisor": 570.0,
+          "exponent": 0.7900000214576721,
+          "tier": "JOURNEYMAN",
+          "xpThreshold": 50000
+        },
+        {
+          "divisor": 10000.0,
+          "exponent": 1.0,
+          "tier": "EXPERT",
+          "xpThreshold": 250000
+        },
+        {
+          "divisor": 20000.0,
+          "exponent": 1.0,
+          "tier": "MASTER",
+          "xpThreshold": 500000
+        }
+      ],
+      "unitName": "an act of cleaning your room, getting haircuts, maintaining good hygiene, clothing, laundry, etc",
+      "weights": {
+        "INTELLIGENCE": 0.20000000298023224,
+        "LUCK": 0.10000000149011612,
+        "PERSONALITY": 0.5,
+        "WILLPOWER": 0.4000000059604645
+      },
+      "xp": 0,
+      "xpPerUnit": 10
+    },
+    {
+      "currentLvl": 0.0,
+      "daysUntilDecay": 3,
+      "decayMultiplier": 2.9708486544493924e-22,
+      "decayRate": 0.009999999776482582,
+      "description": "Testing skill creation",
+      "firstActivity": 0,
+      "hasCustomTiers": false,
+      "id": 52,
+      "inputType": "rep",
+      "isCustom": true,
+      "isMajor": false,
+      "isMinor": false,
+      "lastActivity": -1,
+      "name": "Testing",
+      "tier": 1148141568,
+      "unitName": "units",
+      "weights": {
+        "ENDURANCE": 0.26499998569488525,
+        "INTELLIGENCE": 0.4659999907016754,
+        "LUCK": 0.4659999907016754,
+        "PERSONALITY": 0.2370000034570694,
+        "STRENGTH": 0.16899999976158142,
+        "WILLPOWER": 0.10999999940395355
+      },
+      "xp": 0,
+      "xpPerUnit": 100
+    }
+  ],
+  "totalXP": 0
+}

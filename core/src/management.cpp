@@ -7,6 +7,7 @@ using json = nlohmann::json;
 void CharSheet::logActivity(SkillID id, float units) {
   uint32_t xp = static_cast<uint32_t>(skills[id].xpPerUnit * units);
   addXP(id, xp);
+  evaluatePlayerClass();
 }
 
 XPInputType parseInputType(const std::string &name) {
@@ -17,6 +18,258 @@ XPInputType parseInputType(const std::string &name) {
   if (name == "event")
     return XPInputType::EVENT;
   return XPInputType::EVENT;
+}
+
+void saveConfig(const Config &cfg, const std::filesystem::path &exeDir) {
+  json j;
+  // Convert to absolute paths - if already absolute, this is a no-op
+  auto makeRelativeIfPossible = [&](const std::string &path) -> std::string {
+    std::filesystem::path absPath = std::filesystem::absolute(path);
+    std::filesystem::path absExeDir = std::filesystem::absolute(exeDir);
+
+    // If path is inside exeDir, make it relative
+    auto [rootEnd, nothing] = std::mismatch(absExeDir.begin(), absExeDir.end(),
+                                            absPath.begin(), absPath.end());
+
+    if (rootEnd == absExeDir.end()) {
+      // Path is inside exeDir, make relative
+      return std::filesystem::relative(absPath, absExeDir).string();
+    }
+
+    // Path is outside, keep absolute
+    return absPath.string();
+  };
+
+  j["charSheetPath"] = makeRelativeIfPossible(cfg.charSheetPath);
+  j["classesPath"] = makeRelativeIfPossible(cfg.classesPath);
+  j["skillsPath"] = makeRelativeIfPossible(cfg.skillsPath);
+
+  std::string configPath = (exeDir / "config.json").string();
+  std::ofstream f(configPath);
+  f << j.dump(2);
+}
+
+bool loadConfig(Config &cfg, const std::filesystem::path &exeDir) {
+  std::string configPath =
+      (exeDir / "config.json").string(); // Load from exeDir too!
+  std::ifstream f(configPath);
+
+  if (!f.good()) {
+    // No config file, use defaults
+    cfg.charSheetPath = (exeDir / "charsheet.json").string();
+    cfg.classesPath = (exeDir / "classes.json").string();
+    cfg.skillsPath = (exeDir / "skills.json").string();
+    return false;
+  }
+
+  try {
+    json j = json::parse(f);
+    std::string charPath = j["charSheetPath"].get<std::string>();
+    std::string classPath = j["classesPath"].get<std::string>();
+    std::string skillPath = j["skillsPath"].get<std::string>();
+    // Convert relative paths to absolute
+    // Make absolute relative to exeDir
+    cfg.charSheetPath = (std::filesystem::path(charPath).is_absolute())
+                            ? charPath
+                            : (exeDir / charPath).string();
+
+    cfg.classesPath = (std::filesystem::path(classPath).is_absolute())
+                          ? classPath
+                          : (exeDir / classPath).string();
+
+    cfg.skillsPath = (std::filesystem::path(skillPath).is_absolute())
+                         ? skillPath
+                         : (exeDir / skillPath).string();
+    return true;
+  } catch (...) {
+    cfg.charSheetPath = (exeDir / "charsheet.json").string();
+    cfg.classesPath = (exeDir / "classes.json").string();
+    cfg.skillsPath = (exeDir / "skills.json").string();
+    return false;
+  }
+}
+
+void saveClassRegistry(const std::string &path, const CharSheet &sheet) {
+  json j;
+  j["classes"] = json::array();
+
+  for (const auto &pclass : classRegistry) {
+    json classJson;
+
+    classJson["id"] = pclass.ID;
+    classJson["name"] = pclass.name;
+    classJson["description"] = pclass.description;
+    classJson["isCustom"] = pclass.isCustom;
+
+    // Favored attributes as names
+    json favoredAttrs = json::array();
+    for (AttributeID attrID : pclass.favoredAttributes) {
+      favoredAttrs.push_back(attrNameFromID(attrID));
+    }
+    classJson["favoredAttributes"] = favoredAttrs;
+
+    // Major skills as names
+    json majorSkills = json::array();
+    for (SkillID skillID : pclass.majorSkills) {
+      majorSkills.push_back(sheet.skills[skillID].name);
+    }
+    classJson["majorSkills"] = majorSkills;
+
+    // Minor skills as names
+    json minorSkills = json::array();
+    for (SkillID skillID : pclass.minorSkills) {
+      minorSkills.push_back(sheet.skills[skillID].name);
+    }
+    classJson["minorSkills"] = minorSkills;
+
+    // Required skills with names as keys
+    if (!pclass.requiredSkills.empty()) {
+      json reqSkills = json::object();
+      for (const auto &[skillID, level] : pclass.requiredSkills) {
+        reqSkills[sheet.skills[skillID].name] = level;
+      }
+      classJson["requiredSkills"] = reqSkills;
+    }
+
+    // Perks with ID
+    if (!pclass.classPerks.empty()) {
+      json perks = json::array();
+      for (size_t i = 0; i < pclass.classPerks.size(); i++) {
+        const Perk &perk = pclass.classPerks[i];
+        json perkJson;
+        perkJson["id"] = i;
+        perkJson["name"] = perk.name;
+        perkJson["description"] = perk.description;
+        perkJson["lvlToUnlock"] = perk.lvlToUnlock;
+        perks.push_back(perkJson);
+      }
+      classJson["perks"] = perks;
+    }
+
+    j["classes"].push_back(classJson);
+  }
+
+  std::ofstream f(path);
+  f << j.dump(2);
+}
+
+void saveSkillDefinitions(const std::vector<Skill> &skills,
+                          const std::string &path) {
+  json j = json::object();     // Explicitly create empty object
+  j["skills"] = json::array(); // Explicitly create empty array
+
+  for (const auto &skill : skills) {
+    json skillJson;
+
+    // Core definition fields only
+    skillJson["id"] = skill.ID;
+    skillJson["name"] = skill.name;
+    skillJson["description"] = skill.description;
+
+    // Weights
+    json w = json::object(); // Explicitly create object
+    for (size_t i = 0; i < static_cast<size_t>(AttributeID::COUNT); i++) {
+      if (skill.weights[i] != 0.0f) {
+        w[attrNameFromID(static_cast<AttributeID>(i))] = skill.weights[i];
+      }
+    }
+    skillJson["weights"] = w;
+
+    // Configuration
+    skillJson["daysUntilDecay"] = skill.daysUntilDecay;
+    skillJson["decayRate"] = skill.decayRate;
+    skillJson["isCustom"] = skill.isCustom;
+    skillJson["inputType"] = inputTypeToString(skill.inputType);
+    skillJson["xpPerUnit"] = skill.xpPerUnit;
+    skillJson["unitName"] = skill.unitName;
+    skillJson["hasCustomTiers"] = skill.hasCustomTiers;
+
+    // Custom tiers if present
+    if (skill.hasCustomTiers) {
+      json tierDefs = json::array();
+      for (size_t i = 0; i < 5; i++) {
+        json tierDef;
+        tierDef["tier"] = tierNameFromEnum(skill.customTiers[i].tier);
+        tierDef["xpThreshold"] = skill.customTiers[i].xpThreshold;
+        tierDef["exponent"] = skill.customTiers[i].exponent;
+        tierDef["divisor"] = skill.customTiers[i].divisor;
+        tierDefs.push_back(tierDef);
+      }
+      skillJson["tierDefs"] = tierDefs;
+    }
+
+    j["skills"].push_back(skillJson);
+  }
+
+  // DO NOT add attributes or totalXP - only skills
+
+  std::ofstream f(path);
+  if (!f.good()) {
+    std::cerr << "Failed to open " << path << " for writing!\n";
+    return;
+  }
+  f << j.dump(2);
+}
+
+std::vector<Skill> loadSkillDefinitions(const std::string &path) {
+  std::ifstream f(path);
+  json j = json::parse(f);
+
+  std::vector<Skill> skills;
+
+  for (const auto &js : j["skills"]) {
+    Skill skill;
+
+    // Core definition fields
+    skill.ID = js["id"].get<uint32_t>();
+    skill.name = js["name"].get<std::string>();
+    skill.description = js["description"].get<std::string>();
+
+    // Weights
+    skill.weights = {};
+    for (const auto &[key, val] : js["weights"].items()) {
+      AttributeID attr = parseAttrName(key);
+      skill.weights[static_cast<size_t>(attr)] = val.get<float>();
+    }
+
+    skill.daysUntilDecay = js["daysUntilDecay"].get<uint8_t>();
+    skill.decayRate = js["decayRate"].get<float>();
+    skill.isCustom = js["isCustom"].get<bool>();
+    skill.inputType = parseInputType(js["inputType"].get<std::string>());
+    skill.xpPerUnit = js["xpPerUnit"].get<uint32_t>();
+    skill.unitName = js["unitName"].get<std::string>();
+
+    // Custom tiers
+    if (js.contains("hasCustomTiers") && js["hasCustomTiers"].get<bool>()) {
+      skill.hasCustomTiers = true;
+      if (js.contains("tierDefs") && js["tierDefs"].size() == 5) {
+        for (size_t i = 0; i < 5; i++) {
+          const auto &jt = js["tierDefs"][i];
+          skill.customTiers[i].tier =
+              parseSkillTier(jt["tier"].get<std::string>());
+          skill.customTiers[i].xpThreshold = jt["xpThreshold"].get<uint32_t>();
+          skill.customTiers[i].exponent = jt["exponent"].get<float>();
+          skill.customTiers[i].divisor = jt["divisor"].get<float>();
+        }
+      }
+    } else {
+      skill.hasCustomTiers = false;
+    }
+
+    // Initialize player-specific fields to defaults
+    skill.XP = 0;
+    skill.currentLvl = 0.0f;
+    skill.isMajor = false;
+    skill.isMinor = false;
+    skill.tier = SkillTier::NOVICE;
+    skill.decayMultiplier = 0.0f;
+    skill.firstActivity = std::chrono::system_clock::time_point();
+    skill.lastActivity = std::chrono::system_clock::time_point();
+
+    skills.push_back(std::move(skill));
+  }
+
+  return skills;
 }
 
 void CharSheet::save(const std::string &path) {
@@ -49,6 +302,7 @@ void CharSheet::save(const std::string &path) {
     // }
     // j["unlockedPerks"] = perks;
   }
+  j["totalXP"] = totalXP;
 
   if (DEBUG_MODE)
     std::cout << "Save: Starting skills loop (" << skills.size()
@@ -99,6 +353,7 @@ void CharSheet::save(const std::string &path) {
     skillJson["xp"] = skill.XP;
     skillJson["currentLvl"] = skill.currentLvl;
     skillJson["isMajor"] = skill.isMajor;
+    skillJson["isMinor"] = skill.isMinor;
     skillJson["tier"] = static_cast<int>(skill.tier);
     skillJson["decayMultiplier"] = skill.decayMultiplier;
 
@@ -156,6 +411,9 @@ CharSheet CharSheet::load(const std::string &path) {
   //     sheet.unlockedPerks.insert({classID, perkID});
   //   }
   // }
+  if (j.contains("totalXP")) {
+    sheet.totalXP = j["totalXP"].get<uint32_t>();
+  }
 
   if (DEBUG_MODE)
     std::cout << "Loading skills... \n";
@@ -198,6 +456,7 @@ CharSheet CharSheet::load(const std::string &path) {
       skill.XP = js["xp"].get<uint32_t>();
       skill.currentLvl = js["currentLvl"].get<float>();
       skill.isMajor = js["isMajor"].get<bool>();
+      skill.isMinor = js["isMinor"].get<bool>();
       skill.tier = static_cast<SkillTier>(js["tier"].get<int>());
       skill.decayMultiplier = js["decayMultiplier"].get<float>();
       // Timestamps

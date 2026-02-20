@@ -964,9 +964,9 @@
 			"daysUntilDecay": 14,
 			"decayRate": 0.01,
 			"isCustom": false,
-			"inputType": "hourly",
-			"xpPerUnit": 1,
-			"unitName": "km driven",
+			"inputType": "rep",
+			"xpPerUnit": 100,
+			"unitName": "10 km driven",
 			"hasCustomTiers": true,
 			"tierDefs": [
 				{

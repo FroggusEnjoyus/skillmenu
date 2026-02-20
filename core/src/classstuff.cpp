@@ -7,18 +7,37 @@ std::vector<PlayerClass> classRegistry;
 
 void CharSheet::populateClassRegistry(const std::string &path) {
   std::ifstream f(path);
-  json j = json::parse(f);
-  PlayerClass pclass;
+  if (!f.good()) {
+    std::cerr << "ERROR: Cannot open classes file: " << path << std::endl;
+    return;
+  }
+  json j;
+  try {
+    j = json::parse(f);
+  } catch (const json::parse_error &e) {
+    std::cerr << "ERROR: Failed to parse classes JSON: " << e.what()
+              << std::endl;
+    return;
+  }
 
   if (DEBUG_MODE)
     std::cout << "=== LOADING CLASSES ===\n";
   if (DEBUG_MODE)
     std::cout << "Skills vector size: " << skills.size() << "\n";
 
+  classRegistry.clear();
+
   for (const auto &jc : j["classes"]) {
+    PlayerClass pclass;
     pclass.ID = jc["id"].get<uint32_t>();
     pclass.name = jc["name"].get<std::string>();
     pclass.description = jc["description"].get<std::string>();
+
+    pclass.favoredAttributes.clear();
+    pclass.majorSkills.clear();
+    pclass.minorSkills.clear();
+    pclass.requiredSkills.clear();
+    pclass.classPerks.clear();
 
     if (DEBUG_MODE)
       std::cout << "\nLoading class: " << pclass.name << " (ID " << pclass.ID
@@ -129,6 +148,7 @@ void CharSheet::evaluatePlayerClass() {
 
   for (size_t i = 0; i < activeClass->minorSkills.size(); i++) {
     skillID = activeClass->minorSkills[i];
+    skills[skillID].isMinor = true;
     skillLvlAccumulation += skills[skillID].currentLvl;
     if (DEBUG_MODE)
       std::cout << "Accumulating minor skill " << skillID << ";\n";
@@ -136,6 +156,7 @@ void CharSheet::evaluatePlayerClass() {
 
   activeClassLVL[activeClass->ID] =
       static_cast<uint16_t>(skillLvlAccumulation / 10);
+  recalcAttr();
 }
 
 bool CharSheet::meetsClassRequirements(ClassID id) const {
@@ -170,16 +191,20 @@ void CharSheet::assignClass(ClassID id) {
     attr.classBonusValue = 0;
   }
   if (DEBUG_MODE)
-    std::cout
-        << "clearing old major skill flags and attribute bonus values...\n";
+    std::cout << "clearing old major and minor skill flags and attribute bonus "
+                 "values...\n";
   if (activeClass) {
     if (DEBUG_MODE)
       std::cout << "Active class has " << activeClass->majorSkills.size()
-                << " major skills\n";
+                << " major skills and " << activeClass->minorSkills.size()
+                << "minor skills. \n";
     if (DEBUG_MODE)
       std::cout << "Skills vector size: " << skills.size() << "\n";
     for (SkillID skillID : activeClass->majorSkills) {
       skills[skillID].isMajor = false;
+    }
+    for (SkillID skillID : activeClass->minorSkills) {
+      skills[skillID].isMinor = false;
     }
   }
 
@@ -221,5 +246,4 @@ void CharSheet::assignClass(ClassID id) {
   if (DEBUG_MODE)
     std::cout << "Assigned class " << activeClass->name << " ! \n ";
   evaluatePlayerClass();
-  recalcAttr();
 }
