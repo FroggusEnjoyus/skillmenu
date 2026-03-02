@@ -75,7 +75,7 @@ bool SetupGUI(GUIContext &ctx) {
       initialHeight,
       SDL_WINDOW_OPENGL | SDL_WINDOW_RESIZABLE | SDL_WINDOW_ALLOW_HIGHDPI);
 
-  SDL_SetWindowMinimumSize(ctx.window, 800, 900);
+  SDL_SetWindowMinimumSize(ctx.window, 400, 450);
 
   if (!ctx.window)
     return false;

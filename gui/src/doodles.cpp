@@ -1,5 +1,6 @@
 #include "Painting.h"
 #include "imgui.h"
+#include <cstring>
 #include <iostream>
 
 void RenderTabBar(GUIContext &ctx, CharSheet &sheet) {
@@ -386,6 +387,29 @@ void RenderSkillProgressionPlot(const Skill &skill, float width, float height) {
   // Reserve space in ImGui layout
   ImGui::Dummy(plotSize);
 }
+
+// void RenderEditSkillPopup(CharSheet &sheet, GUIContext &ctx) {
+//   if (ctx.state.showEditSkillPopup) {
+//     ImVec2 winCenter = ImGui::GetMainViewport()->GetCenter();
+//     ImGui::SetNextWindowPos(winCenter, ImGuiCond_Appearing, ImVec2(0.5f,
+//     0.5f));
+//
+//     ImGui::OpenPopup("Edit Skill");
+//     ctx.state.showEditSkillPopup = false;
+//   }
+//
+//   const auto &skill = sheet.skills[ctx.state.selectedSkillID];
+//
+//   if (ImGui::BeginPopupModal("Edit skill", nullptr,
+//                              ImGuiWindowFlags_AlwaysAutoResize |
+//                                  ImGuiWindowFlags_NoMove)) {
+//     ImGui::BeginChild("SkillEditPopup", ImVec2(700, 500), false,
+//                       ImGuiWindowFlags_NoScrollbar);
+//     static char skillName[128] = strncpy(skillName, skill.name,
+//     sizeof(skill.name));
+//
+//   }
+// }
 
 void RenderCreateSkillPopup(CharSheet &sheet, GUIContext &ctx) {
   if (ctx.state.showCreateSkillPopup) {

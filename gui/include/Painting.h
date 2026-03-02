@@ -43,6 +43,7 @@ struct GUIState {
   bool showDecayPopup;
   bool showCreateSkillPopup = false;
   bool showCreateClassPopup = false;
+  bool showEditSkillPopup = false;
 };
 
 struct GUIContext {

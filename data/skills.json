@@ -966,7 +966,7 @@
 			"isCustom": false,
 			"inputType": "rep",
 			"xpPerUnit": 100,
-			"unitName": "10 km driven",
+			"unitName": "km driven",
 			"hasCustomTiers": true,
 			"tierDefs": [
 				{
@@ -1099,7 +1099,6 @@
 				}
 			]
 		},
-
 		{
 			"id": 22,
 			"name": "Rhetoric",
