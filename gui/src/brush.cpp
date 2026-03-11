@@ -99,8 +99,8 @@ bool SetupGUI(GUIContext &ctx) {
       (ctx.exeDir / "assets" / "Kingthings Petrock.ttf").string();
   std::string fontPathLight =
       (ctx.exeDir / "assets" / "Kingthings Petrock light.ttf").string();
-  io.Fonts->AddFontFromFileTTF(fontPath.c_str(), 16.0f);
-  io.Fonts->AddFontFromFileTTF(fontPathLight.c_str(), 16.0f);
+  io.Fonts->AddFontFromFileTTF(fontPath.c_str(), 32.0f);
+  io.Fonts->AddFontFromFileTTF(fontPathLight.c_str(), 24.0f);
   ApplyOblivionTheme();
   ImGui_ImplSDL2_InitForOpenGL(ctx.window, ctx.gl_context);
   ImGui_ImplOpenGL3_Init(ctx.glsl_version);
