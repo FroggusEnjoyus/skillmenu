@@ -92,6 +92,7 @@ install(TARGETS skillmenu-gui
 
 install(FILES
     ${CMAKE_SOURCE_DIR}/data/skills.json
+    ${CMAKE_SOURCE_DIR}/data/config.json
     ${CMAKE_SOURCE_DIR}/data/classes.json
     DESTINATION $ENV{HOME}/.config/skillmenu
 )
