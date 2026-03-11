@@ -84,3 +84,31 @@ configure_file(${CMAKE_SOURCE_DIR}/gui/assets/Kingthings\ Petrock\ light.ttf
                ${CMAKE_RUNTIME_OUTPUT_DIRECTORY}/assets/Kingthings\ Petrock\ light.ttf COPYONLY)
 configure_file(${CMAKE_SOURCE_DIR}/gui/assets/skillmenuBG.png 
                ${CMAKE_RUNTIME_OUTPUT_DIRECTORY}/assets/skillmenuBG.png COPYONLY)
+
+# Install
+install(TARGETS skillmenu-gui
+    RUNTIME DESTINATION $ENV{HOME}/.local/bin
+)
+
+install(FILES
+    ${CMAKE_SOURCE_DIR}/data/skills.json
+    ${CMAKE_SOURCE_DIR}/data/classes.json
+    DESTINATION $ENV{HOME}/.config/skillmenu
+)
+
+install(FILES
+    ${CMAKE_SOURCE_DIR}/gui/assets/skillmenuBG.png
+    ${CMAKE_SOURCE_DIR}/gui/assets/scrollbar.png
+    ${CMAKE_SOURCE_DIR}/gui/assets/scrollbarHandle.png
+    "${CMAKE_SOURCE_DIR}/gui/assets/Kingthings Petrock.ttf"
+    "${CMAKE_SOURCE_DIR}/gui/assets/Kingthings Petrock light.ttf"
+    DESTINATION $ENV{HOME}/.config/skillmenu/assets
+)
+
+configure_file(
+    ${CMAKE_SOURCE_DIR}/skillmenu.desktop.in
+    ${CMAKE_BINARY_DIR}/skillmenu.desktop
+)
+install(FILES ${CMAKE_BINARY_DIR}/skillmenu.desktop
+    DESTINATION $ENV{HOME}/.local/share/applications
+)

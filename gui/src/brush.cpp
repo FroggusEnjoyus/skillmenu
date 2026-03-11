@@ -95,25 +95,26 @@ bool SetupGUI(GUIContext &ctx) {
   ImGuiIO &io = ImGui::GetIO();
 
   // ImGui::StyleColorsDark();
-  io.Fonts->AddFontFromFileTTF("gui/assets/Kingthings Petrock.ttf", 32.0f);
-  io.Fonts->AddFontFromFileTTF("gui/assets/Kingthings Petrock light.ttf",
-                               24.0f);
-
+  std::string fontPath =
+      (ctx.exeDir / "assets" / "Kingthings Petrock.ttf").string();
+  std::string fontPathLight =
+      (ctx.exeDir / "assets" / "Kingthings Petrock light.ttf").string();
+  io.Fonts->AddFontFromFileTTF(fontPath.c_str(), 16.0f);
+  io.Fonts->AddFontFromFileTTF(fontPathLight.c_str(), 16.0f);
   ApplyOblivionTheme();
-
   ImGui_ImplSDL2_InitForOpenGL(ctx.window, ctx.gl_context);
   ImGui_ImplOpenGL3_Init(ctx.glsl_version);
-
-  if (!LoadBackgroundTexture(ctx.background, "gui/assets/skillmenuBG.png")) {
+  std::string bgPath = (ctx.exeDir / "assets" / "skillmenuBG.png").string();
+  if (!LoadBackgroundTexture(ctx.background, bgPath.c_str())) {
     return false;
   }
-
-  if (!LoadBackgroundTexture(ctx.scrollbarTrack, "gui/assets/scrollbar.png")) {
+  std::string sbPath = (ctx.exeDir / "assets" / "scrollbar.png").string();
+  if (!LoadBackgroundTexture(ctx.scrollbarTrack, sbPath.c_str())) {
     return false;
   }
-
-  if (!LoadBackgroundTexture(ctx.scrollbarHandle,
-                             "gui/assets/scrollbarHandle.png")) {
+  std::string sbHandlePath =
+      (ctx.exeDir / "assets" / "scrollbarHandle.png").string();
+  if (!LoadBackgroundTexture(ctx.scrollbarHandle, sbHandlePath.c_str())) {
     return false;
   }
   GLint boundTexture;
