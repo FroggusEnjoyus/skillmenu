@@ -1,6 +1,20 @@
+# Build
 build/
 .cache/
-external/
+
+# Development tools
 testing/
+tags
+compile_commands.json
+imgui.ini
+
+# Assets work files
 gui/assets/*~
-gui/assets/*kra
+gui/assets/*.kra
+
+# Runtime/user data — do not commit
+charsheet.json
+classes.json
+skills.json
+config.json
+*.json.bak
