@@ -1,15 +1,44 @@
 #include "Painting.h"
 #include <iostream>
 
-std::filesystem::path getExecutableDir() {
-  return std::filesystem::canonical("/proc/self/exe").parent_path();
+std::filesystem::path getDataDir() {
+#ifdef _WIN32
+  const char *appdata = std::getenv("APPDATA");
+  std::filesystem::path base = appdata ? appdata : ".";
+#elif __APPLE__
+  const char *home = std::getenv("HOME");
+  std::filesystem::path base =
+      home ? std::filesystem::path(home) / "Library" / "Application Support"
+           : ".";
+#else
+  // Linux/XDG
+  const char *xdgConfig = std::getenv("XDG_CONFIG_HOME");
+  const char *home = std::getenv("HOME");
+  std::filesystem::path base = xdgConfig ? xdgConfig
+                               : home ? std::filesystem::path(home) / ".config"
+                                      : ".";
+#endif
+  std::filesystem::path dataDir = base / "skillmenu";
+  std::filesystem::create_directories(dataDir);
+  return dataDir;
 }
 
 int main(int argc, char *argv[]) {
-  auto exeDir = std::filesystem::path(argv[0]).parent_path();
+  // auto exeDir = std::filesystem::path(argv[0]).parent_path();
+  auto dataDir = getDataDir();
+  auto copyIfMissing = [&](const std::string &filename) {
+    auto dest = dataDir / filename;
+    if (!std::filesystem::exists(dest)) {
+      auto src = std::filesystem::path(argv[0]).parent_path() / filename;
+      if (std::filesystem::exists(src))
+        std::filesystem::copy_file(src, dest);
+    }
+  };
+  copyIfMissing("skills.json");
+  copyIfMissing("classes.json");
 
   GUIContext gui;
-  gui.exeDir = exeDir;
+  gui.exeDir = dataDir;
 
   std::cout << "Exedir = " << gui.exeDir << "\n";
 
@@ -18,7 +47,7 @@ int main(int argc, char *argv[]) {
   }
 
   Config config;
-  loadConfig(config, exeDir);
+  loadConfig(config, dataDir);
   gui.cfg = config;
   std::cout << "charsheet : " << gui.cfg.charSheetPath << "\n";
   std::cout << "skills: " << gui.cfg.skillsPath << "\n";
@@ -29,22 +58,20 @@ int main(int argc, char *argv[]) {
   std::filesystem::path fallbackPath =
       std::filesystem::path(argv[0]).parent_path() / "charsheet.json";
 
-  auto tryLoad =
-      [](const std::filesystem::path &p) -> std::optional<CharSheet> {
-    if (!std::filesystem::exists(p))
-      return std::nullopt;
-    return CharSheet::load(p);
-  };
+  CharSheet sheet;
+  bool characterExists = std::filesystem::exists(gui.cfg.charSheetPath);
 
-  auto greyMaybe = tryLoad(gui.cfg.charSheetPath);
-  if (!greyMaybe)
-    greyMaybe = tryLoad(fallbackPath);
-  if (!greyMaybe) {
-    std::cerr << "Failed to load charsheet from any specified path.\n Try "
-                 "modifying config.json \n";
-    return -1;
+  if (!characterExists) {
+    // First-time setup - create blank character and launch creation wizard
+    std::cout << "Charsheet doesn't exist, running char creation.\n";
+    sheet = createBlankCharacter(gui.cfg.skillsPath, gui.cfg.classesPath);
+    gui.state.charCreation.isFirstTimeSetup = true;
+  } else {
+    // Load existing character
+    sheet = CharSheet::load(gui.cfg.charSheetPath);
+    if (sheet.playerName == std::string("New Character"))
+      gui.state.charCreation.isFirstTimeSetup = true;
   }
-  CharSheet sheet = std::move(*greyMaybe);
 
   std::cout << "Loaded Charsheet for: " << sheet.playerName << "\n";
 
@@ -86,6 +113,10 @@ int main(int argc, char *argv[]) {
   auto lastSave = std::chrono::steady_clock::now();
   const auto saveInterval = std::chrono::seconds(60);
 
+  if (gui.state.charCreation.isFirstTimeSetup) {
+    gui.state.showCharacterCreationPopup = true;
+  }
+
   while (gui.running) {
     if (!ProcessEvents(gui))
       break;
@@ -99,6 +130,8 @@ int main(int argc, char *argv[]) {
 
   // Save on exit
   sheet.save(gui.cfg.charSheetPath);
+  saveSkillDefinitions(sheet.skills, gui.cfg.skillsPath);
+  saveClassRegistry(gui.cfg.classesPath, sheet);
   saveConfig(gui.cfg, gui.exeDir);
 
   DestroyGUI(gui);

@@ -160,14 +160,15 @@ void CharSheet::evaluatePlayerClass() {
 }
 
 bool CharSheet::meetsClassRequirements(ClassID id) const {
-  const PlayerClass &pclass = classRegistry[id];
+  auto it = std::find_if(classRegistry.begin(), classRegistry.end(),
+                         [id](const PlayerClass &c) { return c.ID == id; });
+  if (it == classRegistry.end())
+    return false;
 
-  for (const auto &[skillID, requiredLevel] : pclass.requiredSkills) {
-    if (skills[skillID].currentLvl < requiredLevel) {
+  for (const auto &[skillID, requiredLevel] : it->requiredSkills) {
+    if (skills[skillID].currentLvl < requiredLevel)
       return false;
-    }
   }
-
   return true;
 }
 
@@ -180,8 +181,10 @@ void CharSheet::assignClass(ClassID id) {
     std::cout << "Checking class requirements... \n";
   if (!meetsClassRequirements(id)) {
     // Handle failure - throw exception, return early, log message, etc.
-    std::cerr << "Requirements not met for class " << classRegistry[id].name
-              << "\n";
+    auto it2 = std::find_if(classRegistry.begin(), classRegistry.end(),
+                            [id](const PlayerClass &c) { return c.ID == id; });
+    std::cerr << "Requirements not met for class "
+              << (it2 != classRegistry.end() ? it2->name : "unknown") << "\n";
     return;
   }
 
@@ -213,7 +216,16 @@ void CharSheet::assignClass(ClassID id) {
     std::cout << "Assigning the class and evaluating major flags, attr "
                  "bonuses etc...\n";
 
-  activeClass = &classRegistry[id];
+  auto it = std::find_if(classRegistry.begin(), classRegistry.end(),
+                         [id](const PlayerClass &c) { return c.ID == id; });
+  if (it == classRegistry.end()) {
+    std::cerr << "Class ID " << id << " not found in registry\n";
+    return;
+  }
+
+  // replace all classRegistry[id] accesses with it-> or a reference
+  activeClass = &(*it);
+  // activeClass = &classRegistry[id];
   if (DEBUG_MODE)
     std::cout << "Active class ID = " << activeClass->ID << "\n";
 

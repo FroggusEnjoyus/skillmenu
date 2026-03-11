@@ -1,9 +1,5 @@
 #include "House.h"
 
-std::filesystem::path getExecutableDir() {
-  return std::filesystem::canonical("/proc/self/exe").parent_path();
-}
-
 void printCharSheet(const CharSheet &sheet) {
   std::cout << "\n";
   std::cout << "═══════════════════════════════════════\n";

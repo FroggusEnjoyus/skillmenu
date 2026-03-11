@@ -456,7 +456,7 @@
 		},
 		{
 			"id": 9,
-			"name": "Applied sciences (Physics, Chemistry, Biology, etc)",
+			"name": "Applied sciences",
 			"description": "Applied sciences. Affects your mana pool. Ability to apply mathematical models onlo real-world phenomena, conduct research and experiment. Governs Intelligence, Willpower, Endurance and Luck.",
 			"weights": {
 				"INTELLIGENCE": 0.9,
@@ -573,34 +573,34 @@
 			"hasCustomTiers": true,
 			"tierDefs": [
 				{
+					"divisor": 1.9723573923110962,
+					"exponent": 0.4300000071525574,
 					"tier": "NOVICE",
-					"xpThreshold": 1,
-					"exponent": 0.71,
-					"divisor": 26.0
+					"xpThreshold": 1
 				},
 				{
+					"divisor": 0.31771185994148254,
+					"exponent": 0.1899999976158142,
 					"tier": "APPRENTICE",
-					"xpThreshold": 10000,
-					"exponent": 0.74,
-					"divisor": 114.0
+					"xpThreshold": 10000
 				},
 				{
+					"divisor": 0.5396504402160645,
+					"exponent": 0.25999999046325684,
 					"tier": "JOURNEYMAN",
-					"xpThreshold": 50000,
-					"exponent": 0.79,
-					"divisor": 570.0
+					"xpThreshold": 40000
 				},
 				{
+					"divisor": 0.2836044430732727,
+					"exponent": 0.1899999976158142,
 					"tier": "EXPERT",
-					"xpThreshold": 250000,
-					"exponent": 1.0,
-					"divisor": 10000.0
+					"xpThreshold": 70000
 				},
 				{
+					"divisor": 0.19507689774036407,
+					"exponent": 0.10000000149011612,
 					"tier": "MASTER",
-					"xpThreshold": 500000,
-					"exponent": 1.0,
-					"divisor": 20000.0
+					"xpThreshold": 100000
 				}
 			]
 		},
@@ -1762,13 +1762,13 @@
 				},
 				{
 					"tier": "JOURNEYMAN",
-					"xpThreshold": 3,
+					"xpThreshold": 999998,
 					"exponent": 0.79,
 					"divisor": 570.0
 				},
 				{
 					"tier": "EXPERT",
-					"xpThreshold": 4,
+					"xpThreshold": 999999,
 					"exponent": 1.0,
 					"divisor": 10000.0
 				},
@@ -2528,6 +2528,256 @@
 			"inputType": "event",
 			"xpPerUnit": 10,
 			"unitName": "an act of cleaning your room, getting haircuts, maintaining good hygiene, clothing, laundry, etc",
+			"hasCustomTiers": true,
+			"tierDefs": [
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
+				{
+					"tier": "APPRENTICE",
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
+				},
+				{
+					"tier": "JOURNEYMAN",
+					"xpThreshold": 50000,
+					"exponent": 0.79,
+					"divisor": 570.0
+				},
+				{
+					"tier": "EXPERT",
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
+				},
+				{
+					"tier": "MASTER",
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
+				}
+			]
+		},
+		{
+			"id": 52,
+			"name": "Religion",
+			"description": "Knowledge and following of a religious path. ",
+			"weights": {
+				"INTELLIGENCE": 0.4,
+				"WILLPOWER": 0.9,
+				"PERSONALITY": 0.2,
+				"LUCK": 0.5
+			},
+			"daysUntilDecay": 1,
+			"decayRate": 0.005,
+			"isCustom": false,
+			"inputType": "event",
+			"xpPerUnit": 100,
+			"unitName": "A religious ritual (prayer, visiting a church, religous holidays, days following a fast, etc)",
+			"hasCustomTiers": true,
+			"tierDefs": [
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
+				{
+					"tier": "APPRENTICE",
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
+				},
+				{
+					"tier": "JOURNEYMAN",
+					"xpThreshold": 50000,
+					"exponent": 0.79,
+					"divisor": 570.0
+				},
+				{
+					"tier": "EXPERT",
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
+				},
+				{
+					"tier": "MASTER",
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
+				}
+			]
+		},
+		{
+			"id": 53,
+			"name": "Film knowledge",
+			"description": "Knowledge and understanding of movies. ",
+			"weights": {
+				"INTELLIGENCE": 0.4,
+				"WILLPOWER": 0.9,
+				"PERSONALITY": 0.2,
+				"LUCK": 0.5
+			},
+			"daysUntilDecay": 1,
+			"decayRate": 0.005,
+			"isCustom": false,
+			"inputType": "rep",
+			"xpPerUnit": 200,
+			"unitName": "Movies watched",
+			"hasCustomTiers": true,
+			"tierDefs": [
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
+				{
+					"tier": "APPRENTICE",
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
+				},
+				{
+					"tier": "JOURNEYMAN",
+					"xpThreshold": 50000,
+					"exponent": 0.79,
+					"divisor": 570.0
+				},
+				{
+					"tier": "EXPERT",
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
+				},
+				{
+					"tier": "MASTER",
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
+				}
+			]
+		},
+		{
+			"id": 54,
+			"name": "Internet loremastery",
+			"description": "Knowledge and understanding of the internet. Websites, memes, communities, lore.",
+			"weights": {
+				"INTELLIGENCE": 0.4,
+				"WILLPOWER": 0.9,
+				"PERSONALITY": 0.2,
+				"LUCK": 0.5
+			},
+			"daysUntilDecay": 1,
+			"decayRate": 0.005,
+			"isCustom": false,
+			"inputType": "hourly",
+			"xpPerUnit": 20,
+			"unitName": "Hours spent actually surfing the internet. Doomscrolling is 1/4 as efficient. Online gaming is 1/2 as efficient.",
+			"hasCustomTiers": true,
+			"tierDefs": [
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
+				{
+					"tier": "APPRENTICE",
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
+				},
+				{
+					"tier": "JOURNEYMAN",
+					"xpThreshold": 50000,
+					"exponent": 0.79,
+					"divisor": 570.0
+				},
+				{
+					"tier": "EXPERT",
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
+				},
+				{
+					"tier": "MASTER",
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
+				}
+			]
+		},
+		{
+			"id": 55,
+			"name": "Music knowledge",
+			"description": "Knowledge and understanding of music, different genres and cultures. Music theory and playing music goes into Bardcraft and Song.",
+			"weights": {
+				"INTELLIGENCE": 0.3,
+				"WILLPOWER": 0.2,
+				"PERSONALITY": 0.4,
+				"LUCK": 0.2
+			},
+			"daysUntilDecay": 1,
+			"decayRate": 0.005,
+			"isCustom": false,
+			"inputType": "hourly",
+			"xpPerUnit": 20,
+			"unitName": "Hous spent listening to music.",
+			"hasCustomTiers": true,
+			"tierDefs": [
+				{
+					"tier": "NOVICE",
+					"xpThreshold": 1,
+					"exponent": 0.71,
+					"divisor": 26.0
+				},
+				{
+					"tier": "APPRENTICE",
+					"xpThreshold": 10000,
+					"exponent": 0.74,
+					"divisor": 114.0
+				},
+				{
+					"tier": "JOURNEYMAN",
+					"xpThreshold": 50000,
+					"exponent": 0.79,
+					"divisor": 570.0
+				},
+				{
+					"tier": "EXPERT",
+					"xpThreshold": 250000,
+					"exponent": 1.0,
+					"divisor": 10000.0
+				},
+				{
+					"tier": "MASTER",
+					"xpThreshold": 500000,
+					"exponent": 1.0,
+					"divisor": 20000.0
+				}
+			]
+		},
+		{
+			"id": 56,
+			"name": "Psychology",
+			"description": "Understanding of the human psyche, be it your own or others. Having the toolchain to probe it, and morph it, if needs to be.",
+			"weights": {
+				"INTELLIGENCE": 0.8,
+				"WILLPOWER": 0.4,
+				"PERSONALITY": 0.4,
+				"LUCK": 0.3
+			},
+			"daysUntilDecay": 1,
+			"decayRate": 0.005,
+			"isCustom": false,
+			"inputType": "event",
+			"xpPerUnit": 500,
+			"unitName": "Psychological concepts probed",
 			"hasCustomTiers": true,
 			"tierDefs": [
 				{

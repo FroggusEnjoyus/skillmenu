@@ -18,8 +18,8 @@
 			"majorSkills": ["Athletics", "Lifting", "Acrobatics"],
 			"minorSkills": ["Hand-to-hand", "Wrestling", "Meditation/prayer"],
 			"requiredSkills": {
-				"Athletics": 40.0,
-				"Lifting": 35.0
+				"Athletics": 25.0,
+				"Lifting": 25.0
 			},
 			"perks": [
 				{
@@ -50,8 +50,8 @@
 			"majorSkills": ["Reading", "Writing", "History", "Philosophy"],
 			"minorSkills": ["Mathematics", "Investigation", "Memory Palace"],
 			"requiredSkills": {
-				"Reading": 50.0,
-				"Writing": 30.0,
+				"Reading": 25.0,
+				"Writing": 25.0,
 				"History": 25.0
 			},
 			"perks": [
@@ -82,8 +82,8 @@
 				"Memory Palace"
 			],
 			"requiredSkills": {
-				"Psychonautics": 60.0,
-				"Meditation/prayer": 40.0
+				"Psychonautics": 25.0,
+				"Meditation/prayer": 25.0
 			},
 			"perks": [
 				{

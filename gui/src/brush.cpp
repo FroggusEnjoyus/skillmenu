@@ -26,24 +26,30 @@ bool LoadBackgroundTexture(BackgroundTexture &bg, const char *filepath) {
 
 void RenderBackground(const BackgroundTexture &bg, float windowWidth,
                       float windowHeight) {
-
+  bool landscape = windowWidth > windowHeight;
   ImGui::SetNextWindowPos(ImVec2(0, 0));
   ImGui::SetNextWindowSize(ImVec2(windowWidth, windowHeight));
+  ImGui::Begin("Background", nullptr,
+               ImGuiWindowFlags_NoTitleBar | ImGuiWindowFlags_NoResize |
+                   ImGuiWindowFlags_NoMove | ImGuiWindowFlags_NoScrollbar |
+                   ImGuiWindowFlags_NoScrollWithMouse |
+                   ImGuiWindowFlags_NoCollapse |
+                   ImGuiWindowFlags_NoBringToFrontOnFocus |
+                   ImGuiWindowFlags_NoFocusOnAppearing |
+                   ImGuiWindowFlags_NoNavFocus | ImGuiWindowFlags_NoBackground);
 
-  ImGui::Begin(
-      "Background", nullptr,
-      ImGuiWindowFlags_NoTitleBar | ImGuiWindowFlags_NoResize |
-          ImGuiWindowFlags_NoMove | ImGuiWindowFlags_NoScrollbar |
-          ImGuiWindowFlags_NoScrollWithMouse | ImGuiWindowFlags_NoCollapse |
-          ImGuiWindowFlags_NoBringToFrontOnFocus |
-          ImGuiWindowFlags_NoFocusOnAppearing | ImGuiWindowFlags_NoNavFocus |
-          ImGuiWindowFlags_NoBackground); // Important!
+  ImDrawList *dl = ImGui::GetWindowDrawList();
 
-  // float tilesY = windowHeight / bg.height;
-
-  ImGui::GetWindowDrawList()->AddImage(
-      (ImTextureID)(intptr_t)bg.textureID, ImVec2(0, 0),
-      ImVec2(windowWidth, windowHeight), ImVec2(0, 0), ImVec2(1, 1));
+  if (landscape) {
+    dl->AddImageQuad((ImTextureID)(intptr_t)bg.textureID, ImVec2(0, 0),
+                     ImVec2(windowWidth, 0), ImVec2(windowWidth, windowHeight),
+                     ImVec2(0, windowHeight), ImVec2(0.0f, 1.0f),
+                     ImVec2(0.0f, 0.0f), ImVec2(1.0f, 0.0f),
+                     ImVec2(1.0f, 1.0f));
+  } else {
+    dl->AddImage((ImTextureID)(intptr_t)bg.textureID, ImVec2(0, 0),
+                 ImVec2(windowWidth, windowHeight), ImVec2(0, 0), ImVec2(1, 1));
+  }
 
   ImGui::End();
 }

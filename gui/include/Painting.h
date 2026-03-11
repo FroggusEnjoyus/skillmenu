@@ -11,6 +11,8 @@
 #include <SDL_opengl.h>
 #include <SDL_surface.h>
 #include <SDL_video.h>
+#include <map>
+#include <vector>
 
 enum class MenuTab : uint8_t {
   GENERAL = 0,
@@ -44,6 +46,10 @@ struct GUIState {
   bool showCreateSkillPopup = false;
   bool showCreateClassPopup = false;
   bool showEditSkillPopup = false;
+  bool showEditClassPopup = false;
+
+  CharacterCreationState charCreation;
+  bool showCharacterCreationPopup = false;
 };
 
 struct GUIContext {

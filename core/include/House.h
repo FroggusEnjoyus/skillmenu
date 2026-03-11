@@ -133,8 +133,8 @@ struct Skill {
   std::chrono::system_clock::time_point firstActivity;
   std::chrono::system_clock::time_point lastActivity;
 
-  bool isMajor;
-  bool isMinor;
+  bool isMajor = false;
+  bool isMinor = false;
 };
 
 struct Perk {
@@ -215,7 +215,42 @@ public:
   void save(const std::string &path);
   static CharSheet load(const std::string &path);
 
+  std::unordered_set<std::string> completedQuizzes;
+
 private:
+};
+
+struct QuizQuestion {
+  std::string question;
+  std::vector<std::string> options;
+  std::vector<std::map<std::string, int>> skillWeights;
+  uint8_t maxSelectableAnswers = 1;
+  bool isFollowing;
+  std::vector<std::string>
+      criteriaToShow; // If the question is a foolowing one, which options in
+                      // the previous question unlock it.
+  std::vector<uint8_t> selectedAnswers;
+};
+
+struct Quiz {
+  std::string name;
+  std::string description;
+  std::vector<QuizQuestion> questions;
+  bool completed;
+};
+
+struct CharacterCreationState {
+
+  bool inProgress = false;
+  bool isFirstTimeSetup = false;
+  bool classSelected = false;
+  std::string characterName;
+  int currentQuizIndex = -1;
+  int currentQuestionIndex = 0;
+  uint16_t selectedStartingClassID;
+
+  std::vector<Quiz> quizzes;
+  std::map<std::string, int> accumulatedXP;
 };
 
 // helper functions
@@ -223,6 +258,9 @@ void saveClassRegistry(const std::string &path, const CharSheet &sheet);
 std::vector<Skill> loadSkillDefinitions(const std::string &path);
 void saveSkillDefinitions(const std::vector<Skill> &skills,
                           const std::string &path);
+CharSheet createBlankCharacter(const std::string &skillsPath,
+                               const std::string &classesPath);
+void initializePlayerSkillFields(std::vector<Skill> &skills);
 
 SkillTier parseSkillTier(const std::string &name);
 AttributeID parseAttrName(const std::string &name);
@@ -231,6 +269,12 @@ std::string attrNameFromID(AttributeID id);
 std::string tierNameFromEnum(SkillTier tier);
 std::string inputTypeToString(XPInputType type);
 extern const TierDef &getTier(const Skill &skill);
+
+// quiz stuff
+// Quiz createPeronalityQuiz();
+std::vector<Quiz> initializeQuizzes();
+void applyQuizResults(CharSheet &sheet, const std::vector<Quiz> &quizzes);
+std::vector<uint16_t> suggestClasses(const CharSheet &sheet, int topN = 3);
 
 // external variables
 extern std::vector<PlayerClass> classRegistry;

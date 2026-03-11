@@ -20,6 +20,84 @@ XPInputType parseInputType(const std::string &name) {
   return XPInputType::EVENT;
 }
 
+CharSheet createBlankCharacter(const std::string &skillsPath,
+                               const std::string &classesPath) {
+  CharSheet sheet = CharSheet::load(skillsPath);
+  for (auto &skill : sheet.skills) {
+    skill.XP = 0;
+    skill.currentLvl = 0.0f;
+    skill.isMajor = false;
+    skill.tier = SkillTier::NOVICE;
+    skill.decayMultiplier = 0.0f;
+    skill.firstActivity = std::chrono::system_clock::now();
+    skill.lastActivity = std::chrono::system_clock::time_point(); // Epoch
+  }
+
+  for (size_t i = 0; i < static_cast<size_t>(AttributeID::COUNT); i++) {
+    sheet.attributes[i] = *attributeDefinitions[i];
+    sheet.attributes[i].baseValue = 10;
+    sheet.attributes[i].calculatedValue = 10;
+    sheet.attributes[i].classBonusValue = 0;
+  }
+
+  sheet.populateClassRegistry(classesPath);
+  if (DEBUG_MODE)
+    std::cout << "Available classes:\n";
+  for (const auto &pclass : classRegistry) {
+    std::cout << "  [" << pclass.ID << "] " << pclass.name << "\n";
+  }
+
+  if (!classRegistry.empty()) {
+    sheet.assignClass(0);
+    std::cout << "Assigned class \"Commoner\"... \n";
+  }
+
+  sheet.playerName = "New Character";
+  sheet.totalXP = 0;
+  sheet.savedClassID = 0xFFFF;
+
+  return sheet;
+}
+
+void initializePlayerSkillFields(std::vector<Skill> &skills) {
+  for (auto &skill : skills) {
+    skill.XP = 0;
+    skill.currentLvl = 0.0f;
+    skill.isMajor = false;
+    skill.isMinor = false;
+    skill.tier = SkillTier::NOVICE;
+    skill.decayMultiplier = 0.0f;
+    skill.firstActivity = std::chrono::system_clock::now();
+    skill.lastActivity = std::chrono::system_clock::time_point();
+  }
+}
+
+void applyClassStartingXP(CharSheet &sheet, uint16_t classID) {
+  auto it = std::find_if(classRegistry.begin(), classRegistry.end(),
+                         [&](const PlayerClass &c) { return c.ID == classID; });
+
+  if (it == classRegistry.end())
+    return;
+
+  const auto &pclass = *it;
+
+  // Journeyman tier (50,000 XP) for major skills
+  for (SkillID skillID : pclass.majorSkills) {
+    if (skillID < sheet.skills.size()) {
+      sheet.logActivity(skillID,
+                        (int)(50000 / sheet.skills[skillID].xpPerUnit));
+    }
+  }
+
+  // Apprentice tier (10,000 XP) for minor skills
+  for (SkillID skillID : pclass.minorSkills) {
+    if (skillID < sheet.skills.size()) {
+      sheet.logActivity(skillID,
+                        (int)(11000 / sheet.skills[skillID].xpPerUnit));
+    }
+  }
+}
+
 void saveConfig(const Config &cfg, const std::filesystem::path &exeDir) {
   json j;
   // Convert to absolute paths - if already absolute, this is a no-op
@@ -387,6 +465,11 @@ void CharSheet::save(const std::string &path) {
                                {"baseValue", attr.baseValue},
                                {"calculatedValue", attr.calculatedValue}});
   }
+  // Completed quizzes
+  json completedArr = json::array();
+  for (const auto &name : completedQuizzes)
+    completedArr.push_back(name);
+  j["completedQuizzes"] = completedArr;
 
   if (DEBUG_MODE)
     std::cout << "Save: Writing to file\n";
@@ -508,5 +591,77 @@ CharSheet CharSheet::load(const std::string &path) {
     sheet.savedClassID = classID;
   }
 
+  // completed quizzes
+  if (j.contains("completedQuizzes")) {
+    for (const auto &name : j["completedQuizzes"])
+      sheet.completedQuizzes.insert(name.get<std::string>());
+  }
+
   return sheet;
+}
+
+void CharSheet::removeCustomSkill(SkillID id) {
+  if (id >= skills.size())
+    return;
+  if (!skills[id].isCustom)
+    return;
+
+  skills.erase(skills.begin() + id);
+
+  // Re-index IDs after the removed slot
+  for (size_t i = id; i < skills.size(); ++i)
+    skills[i].ID = static_cast<SkillID>(i);
+
+  // Fix up class registry references
+  for (auto &pclass : classRegistry) {
+    auto fixList = [&](std::vector<SkillID> &list) {
+      list.erase(std::remove(list.begin(), list.end(), id), list.end());
+      for (auto &sid : list)
+        if (sid > id)
+          --sid;
+    };
+    fixList(pclass.majorSkills);
+    fixList(pclass.minorSkills);
+  }
+
+  // Fix active class pointers
+  if (activeClass) {
+    auto fixList = [&](std::vector<SkillID> &list) {
+      list.erase(std::remove(list.begin(), list.end(), id), list.end());
+      for (auto &sid : list)
+        if (sid > id)
+          --sid;
+    };
+    fixList(activeClass->majorSkills);
+    fixList(activeClass->minorSkills);
+  }
+}
+
+void CharSheet::removeCustomClass(ClassID id) {
+  auto it = std::find_if(classRegistry.begin(), classRegistry.end(),
+                         [id](const PlayerClass &c) { return c.ID == id; });
+
+  if (it == classRegistry.end())
+    return;
+  if (!it->isCustom)
+    return;
+
+  bool wasActive = (activeClass && activeClass->ID == id);
+
+  activeClass = nullptr; // kill the pointer before the vector shifts
+
+  classRegistry.erase(it);
+
+  // Re-index IDs
+  for (size_t i = 0; i < classRegistry.size(); ++i)
+    classRegistry[i].ID = static_cast<ClassID>(i);
+
+  activeClassLVL.erase(id);
+  classSkillIncreases.erase(id);
+
+  if (savedClassID == id)
+    savedClassID = 0xFFFF;
+
+  if (wasActive)
+    assignClass(0); // Fall back to Commoner
 }
