@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Skillmenu
+Comment=RPG life skill tracker
+Exec=$ENV{HOME}/.local/bin/skillmenu-gui
+Icon=$ENV{HOME}/.config/skillmenu/assets/skillmenuBG.png
+Type=Application
+Categories=Utility;
+Terminal=false
