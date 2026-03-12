@@ -31,14 +31,14 @@ sudo xbps-install cmake SDL2-devel SDL2_image-devel nlohmann-json \
 ## Build
 
 ```bash
-git clone --recurse-submodules <repo-url>
+git clone --recurse-submodules https://github.com/FroggusEnjoyus/skillmenu
 cd Skillmenu
 mkdir build
 cmake -B build
 cmake --build build -j$(nproc)
 ```
 
-### to install for user
+#### to install for user
 
 ```bash
 cmake --install build
@@ -51,7 +51,7 @@ cmake --install build
 ./build/bin/skillmenu-gui
 ```
 
-### or if installed
+#### or if installed
 
 ```bash
 skillmenu-gui
