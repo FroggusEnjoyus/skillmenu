@@ -19,3 +19,4 @@ skills.json
 config.json
 *.json.bak
 mailmap
+setup.sh
